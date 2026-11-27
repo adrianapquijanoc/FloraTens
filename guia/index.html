@@ -963,7 +963,37 @@ function planFor(n){
   if(n>5)return{mode:2,presses:1,flash:2,level:10,why:'dolor mayor a 5'};
   return{mode:1,presses:0,flash:1,level:n*2,why:'dolor de 5 o menos'};
 }
+/* ===== aprendizaje: promedio ponderado por sesiones parecidas ===== */
+function cycleDayToday(){
+  if(use()==='muscular')return null;
+  const st=starts();if(!st.length)return null;
+  const d=diff(iso(new Date()),st[st.length-1])+1;return d>=1&&d<=60?d:null;
+}
+function suggested(n,zone){
+  const hoy=cycleDayToday();
+  const base=logs().filter(l=>l.level!=null&&Math.abs(l.pain-n)<=1&&(!zone||l.zone===zone)&&(l.nextLvl!=null||l.relief==='mucho'));
+  if(base.length<3)return null;
+  let grupo=base,byDay=false;
+  if(hoy){const g=base.filter(l=>l.day&&Math.abs(l.day-hoy)<=1);if(g.length>=2){grupo=g;byDay=true}}
+  let suma=0,peso=0;
+  grupo.slice(-8).forEach((l,i,a)=>{
+    const w=(i+1)/a.length;
+    const bueno=l.relief==='mucho'&&!l.hurt&&l.first==='igual';
+    const k=w*(bueno?2:1);
+    suma+=(l.nextLvl!=null?l.nextLvl:l.level)*k;peso+=k;
+  });
+  let lv=Math.round(suma/peso);
+  const lv0=l=>l.nextLvl!=null?l.nextLvl:l.level;
+  const last=base[base.length-1],ref=lv0(last);
+  if(byDay){const gl=grupo[grupo.length-1],gr=lv0(gl);lv=Math.max(gr-2,Math.min(gr+2,lv));lv=Math.max(ref-4,Math.min(ref+4,lv))}  /* por día del ciclo: hasta 4 niveles de tu última sesión */
+  else lv=Math.max(ref-2,Math.min(ref+2,lv));      /* nunca cambia de golpe: máximo 2 niveles */
+  return{level:Math.max(1,Math.min(30,lv)),count:Math.min(grupo.length,8),byDay};
+}
 function adjusted(n,base){
+  const sg=suggested(n,null);
+  if(sg)return{level:sg.level,from:0,pref:'avg',cnt:sg.count,byDay:sg.byDay};
+  const pr=logs().filter(l=>l.nextLvl!=null&&Math.abs(l.pain-n)<=1).slice(-1)[0];
+  if(pr)return{level:Math.max(1,Math.min(30,pr.nextLvl)),from:0,pref:pr.next};
   const ok=logs().filter(l=>l.relief==='mucho'&&Math.abs(l.pain-n)<=1);
   if(ok.length<2)return{level:base,from:0};
   const lv=Math.round(ok.slice(-4).reduce((a,l)=>a+l.level,0)/Math.min(ok.length,4));
@@ -988,7 +1018,10 @@ function musPlan(n){
   let mode=1,level=null,note='';
   if(last){
     mode=last.mode;level=last.level;
-    if(last.relief==='mucho')note='La última vez en esta zona te alivió mucho. Repetimos tu configuración.';
+    const sg=suggested(n,zone);
+    if(sg){level=sg.level;note='Según tus últimas '+sg.count+' sesiones en esta zona con un dolor parecido, empiezas en el nivel '+sg.level+'. Lo ajusto con lo que me vas contando.'}
+    else if(last.nextLvl!=null){level=Math.max(1,Math.min(30,last.nextLvl));note='Empiezas en el nivel que dejamos para ti la última vez en esta zona.'}
+    else if(last.relief==='mucho')note='La última vez en esta zona te alivió mucho. Repetimos tu configuración.';
     else if(last.relief==='medio')note='La última vez te alivió algo. Empieza ahí y ajusta a tu gusto.';
     else{level=Math.min(30,level+2);note='La última vez te alivió poco, así que subo 2 niveles. Nunca debe doler.';
       const two=hist.slice(-2);if(two.length===2&&two.every(l=>l.relief==='poco')&&mode<3){mode++;note+=' Dos sesiones con poco alivio: prueba el modo '+mode+'.'}}
@@ -1015,7 +1048,7 @@ function pick(n,keepLevel){
   clearInterval(cTimer);store.set('pain',n);
   [...pw.children].forEach((b,i)=>b.setAttribute('aria-pressed',i+1===n));
   if(musZone()){musPlan(n);return}
-  const p=planFor(n);const aj=adjusted(n,p.level);p.level=keepLevel||aj.level;p.adj=keepLevel?0:aj.from;
+  const p=planFor(n);const aj=adjusted(n,p.level);p.level=keepLevel||aj.level;p.adj=keepLevel?0:aj.from;p.pref=keepLevel?null:aj.pref;p.cnt=aj.cnt;p.byDay=aj.byDay;
   p.ceil=ceilingFor(n,null);if(p.ceil!==null&&p.level>p.ceil)p.level=p.ceil;
   const pl=$('#plan');pl.hidden=false;
   document.body.classList.toggle('calm',n>=7);
@@ -1029,6 +1062,7 @@ function pick(n,keepLevel){
   pl.innerHTML='<span class="eyebrow">Tu plan</span><h2>Modo '+p.mode+' · nivel '+p.level+'</h2>'
    +T.map((t,i)=>'<div class="tile"><span class="n">'+(i+1)+'</span><div>'+t+'</div></div>').join('')
    +(p.adj?'<div class="callout">Ajusté tu nivel con tus últimas '+p.adj+' sesiones en las que sentiste mucho alivio.</div>':'')
+   +(p.pref==='avg'?'<div class="callout">Según tus últimas '+p.cnt+' sesiones con un dolor parecido'+(p.byDay?' y en días parecidos de tu ciclo':'')+', empiezas en el nivel <b>'+p.level+'</b>. Lo ajusto con lo que me vas contando.</div>':p.pref?'<div class="callout">Empiezas en el nivel que dejamos para ti la última vez'+(p.pref==='igual'?', igual que antes.':p.pref==='suave'?', un poco más suave.':', un poco más fuerte.')+'</div>':'')
    +(p.ceil!==null?'<div class="callout">Con un dolor parecido a este, tu límite cómodo es el <b>nivel '+p.ceil+'</b>. No paso de ahí. Este límite cambia según tu dolor y lo voy ajustando contigo.</div>':'')
    +'<div class="callout">El masaje debe sentirse <b>tan fuerte como tu dolor</b>, pero nunca doloroso. Si duele, baja 2 niveles: oprime − dos veces.</div>'
    +'<button class="btn block" id="startCoach">Empecemos, acompáñame 10 minutos</button>';
@@ -1037,23 +1071,28 @@ function pick(n,keepLevel){
 }
 function startCoach(p,n0){
   clearInterval(cTimer);const c=$('#coach');c.hidden=false;
-  let k=0,left=120,lvl=p.level,waiting=false;const hurts=[];
+  let k=0,left=120,lvl=p.level,waiting=false,first=null;const hurts=[];
   c.scrollIntoView({behavior:'smooth',block:'start'});
   const draw=()=>{
     if(k>=5){clearInterval(cTimer);
       c.innerHTML='<h2>¡Lo lograste! Pasaron los 10 minutos</h2><p class="muted">Quedaste en modo '+p.mode+', nivel '+lvl+'. Disfruta el resto de la sesión. Si en algún momento duele, oprime − dos veces.</p><p><b>¿Cuánto te alivió?</b></p><div class="row"><button class="btn ghost" data-r="poco">Poco</button><button class="btn soft" data-r="medio">Algo</button><button class="btn" data-r="mucho">Mucho</button></div>';
       c.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>{
-        saveCfg(n0,p,lvl);
-        const st=starts(),day=st.length?diff(iso(new Date()),st[st.length-1])+1:null;
-        const L=logs();L.push({date:iso(new Date()),day:(use()==='muscular')?null:((day&&day<=60)?day:null),pain:n0,mode:p.mode,level:lvl,relief:b.dataset.r,hurt:hurts.length?Math.min(...hurts):null,zone:use()!=='menstrual'?(store.get('zone')||null):null});store.set('logs',L.slice(-60));
-        cycleAll();petals();
-        c.innerHTML='<h2>Listo, lo guardé</h2><p class="muted">Anoté tu sesión'+(b.dataset.r==='mucho'?'. La próxima vez usaré este nivel como referencia.':'. Con más sesiones afino tu nivel.')+'</p>'+(b.dataset.r==='poco'?'<div class="callout">Si el dolor sigue fuerte y casi nada lo alivia, coméntalo con tu ginecóloga.</div>':'');
+        const relief=b.dataset.r;
+        c.innerHTML='<span class="eyebrow">Una última pregunta</span><h2>Para la próxima vez, ¿dejo tu configuración igual o la cambio?</h2><p class="muted">Hoy terminaste en modo '+p.mode+', nivel '+lvl+'.</p><div style="display:flex;flex-direction:column;gap:10px"><button class="btn" data-nx="igual">Déjala igual (nivel '+lvl+')</button><button class="btn soft" data-nx="suave">Cámbiala: más suave (nivel '+Math.max(1,lvl-1)+')</button><button class="btn soft" data-nx="fuerte">Cámbiala: más fuerte (nivel '+Math.min(30,lvl+1)+')</button></div>';
+        c.querySelectorAll('[data-nx]').forEach(nb=>nb.onclick=()=>{
+          const nx=nb.dataset.nx,nl=nx==='suave'?Math.max(1,lvl-1):nx==='fuerte'?Math.min(30,lvl+1):lvl;
+          saveCfg(n0,p,nl);
+          const st=starts(),day=st.length?diff(iso(new Date()),st[st.length-1])+1:null;
+          const L=logs();L.push({date:iso(new Date()),day:(use()==='muscular')?null:((day&&day<=60)?day:null),pain:n0,mode:p.mode,level:lvl,relief:relief,hurt:hurts.length?Math.min(...hurts):null,zone:use()!=='menstrual'?(store.get('zone')||null):null,lvl0:p.level,first:first,next:nx,nextLvl:nl});store.set('logs',L.slice(-60));
+          cycleAll();petals();
+          c.innerHTML='<h2>Listo, lo guardé</h2><p class="muted">Anoté tu sesión. '+(nx==='igual'?'La próxima vez empiezas en el nivel '+nl+'.':'La próxima vez empiezas en el nivel '+nl+', un poco más '+(nx==='suave'?'suave':'fuerte')+'.')+' Con más sesiones afino tu nivel.</p>'+(relief==='poco'?'<div class="callout">Si el dolor sigue fuerte y casi nada lo alivia, coméntalo con tu ginecóloga.</div>':'');
+        });
       });return}
     if(waiting){
-      c.innerHTML='<span class="eyebrow">Chequeo '+(k+1)+' de 5</span><h2>¿El masaje se siente igual que tu dolor?</h2><p class="muted">Debe sentirse tan fuerte como tu dolor, pero sin doler.</p><div style="display:flex;flex-direction:column;gap:10px"><button class="btn" id="okb">Igual, va bien</button><button class="btn soft" id="soft">Más suave que mi dolor</button><button class="btn ghost" id="hurt">Me duele</button></div><p id="cmsg"></p>';
-      $('#soft').onclick=()=>{lvl=Math.min(30,lvl+1);$('#cmsg').innerHTML='Oprime <b>+ una vez</b>. Ahora estás en el nivel <b>'+lvl+'</b>. Espera un momento y dime si ya se siente igual.'};
-      $('#okb').onclick=()=>{k++;waiting=false;left=120;draw()};
-      $('#hurt').onclick=()=>{hurts.push(lvl);lvl=Math.max(0,lvl-2);$('#cmsg').innerHTML='Tranqui. Oprime <b>− dos veces</b>. Ahora estás en el nivel <b>'+lvl+'</b>. Revisa de nuevo cuando pase un momento.'};
+      c.innerHTML='<span class="eyebrow">Chequeo '+(k+1)+' de 5</span><h2>'+(k===0?'¿Cómo se siente el masaje?':'¿El masaje se siente igual que tu dolor?')+'</h2><p class="muted">Debe sentirse tan fuerte como tu dolor, pero sin doler.'+(k===0?' Si duele, lo bajo 2 niveles. Si se siente muy suave, lo subo 1. Si está igual, lo dejo así.':'')+'</p><div style="display:flex;flex-direction:column;gap:10px"><button class="btn" id="okb">Igual que mi dolor, va bien</button><button class="btn soft" id="soft">Muy suave, casi no lo siento</button><button class="btn ghost" id="hurt">Me duele</button></div><p id="cmsg"></p>';
+      $('#soft').onclick=()=>{if(k===0&&first===null)first='suave';lvl=Math.min(30,lvl+1);$('#cmsg').innerHTML='Oprime <b>+ una vez</b>. Ahora estás en el nivel <b>'+lvl+'</b>. Espera un momento y dime si ya se siente igual.'};
+      $('#okb').onclick=()=>{if(k===0&&first===null)first='igual';k++;waiting=false;left=120;draw()};
+      $('#hurt').onclick=()=>{if(k===0&&first===null)first='duele';hurts.push(lvl);lvl=Math.max(0,lvl-2);$('#cmsg').innerHTML='Tranqui. Oprime <b>− dos veces</b>. Ahora estás en el nivel <b>'+lvl+'</b>. Revisa de nuevo cuando pase un momento.'};
     }else{
       const m=Math.floor(left/60),s=String(left%60).padStart(2,'0');
       c.innerHTML='<span class="eyebrow">Acompañándote · chequeo '+(k+1)+' de 5</span><div class="clock">'+m+':'+s+'</div><p class="muted">Te pregunto cómo te sientes cada 2 minutos. Nivel actual: '+lvl+'.</p><button class="btn soft" id="skip">Preguntarme ahora</button>';
