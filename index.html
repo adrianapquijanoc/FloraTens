@@ -252,6 +252,52 @@ footer{background:var(--indigo-dark); color:#CDBFD0; padding:44px 0 90px; font-s
   .topbar{font-size:12px; padding:8px 10px;} .topbar .x{display:none;}
 }
 @media(max-width:480px){.foot-grid{grid-template-columns:1fr;} .price-box .now{font-size:36px;} .specs{grid-template-columns:1fr;} .cmp th,.cmp td{padding:12px 6px; font-size:13px;} .cmp th:first-child,.cmp td:first-child{padding-left:12px;} .wrap{padding:0 16px;} header nav{padding:10px 16px;}}
+
+/* ===== estilo tipo Lummia: bloques pastel, esquinas redondas ===== */
+body{background:#F4F0FA;}
+.topbar{background:#FBEFA8; color:var(--indigo); text-transform:uppercase; letter-spacing:.06em; font-size:12.5px; font-weight:700;}
+header{background:rgba(244,240,250,.94); border-bottom:none;}
+.pdp{background:transparent;}
+.blk{margin:14px 14px; border-radius:40px;}
+.story.blk{background:#FBE3EB;} .how.blk{background:#E3E6FA;} .safe.blk{background:#DDEFFB;} .final.blk{background:#FBEFA8;}
+.yel{background:#FFF4C4; margin:14px 14px; border-radius:40px;}
+.guar.blk{margin:14px 14px; border-radius:40px;}
+.gal-main{border-radius:32px; background:#E9E2F4; border:none;}
+.thumb{border-radius:16px; background:#E9E2F4;}
+.offer,.step,.ben,.safe-card,.cmp,.incl-grid{border-radius:26px;}
+.btn,.cta-main{border-radius:100px;}
+.tiles{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:18px;}
+.tile{border-radius:20px; padding:16px 8px; text-align:center; font-size:13px; font-weight:600; line-height:1.3; color:var(--indigo-dark);}
+.tile svg{display:block; margin:0 auto 8px;}
+.t1{background:#FFF4C4;} .t2{background:#D3ECFB;} .t3{background:#FADADF;} .t4{background:#DAD8F2;}
+@media(max-width:480px){.tiles{grid-template-columns:repeat(2,1fr);}}
+.mini-acc{margin-top:18px; border-top:1.5px solid #D7D2EC;}
+.mini-acc .faq-q{font-size:15px; padding:16px 2px; font-weight:700;}
+.mini-acc .faq-item{border-bottom:1.5px solid #D7D2EC;}
+.faqbox{background:#D3ECFB; border-radius:40px; margin:14px 14px; padding:56px 0;}
+.faqbox .wrap{display:grid; grid-template-columns:.8fr 1.2fr; gap:36px; align-items:start;}
+.faqbox h2{font-size:34px; line-height:1.15;}
+.faqbox p{color:#4D5B73; margin:12px 0 22px;}
+.faqbox .faq-item{background:#fff; border-radius:24px; border:none; margin-bottom:10px; padding:0 20px;}
+.faqbox .faq-q .plus{background:#B9B7E8; color:var(--indigo); width:32px; height:32px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:20px; flex:none;}
+.faqbox .faq-list{max-width:none; margin:0;}
+@media(max-width:900px){.faqbox .wrap{grid-template-columns:1fr;} .faqbox h2{font-size:28px;} .blk,.yel,.faqbox{margin:12px 8px; border-radius:30px;}}
+.pay{display:flex; gap:8px; flex-wrap:wrap; align-items:center;}
+.pay span{background:#fff; color:var(--indigo-dark); font-weight:700; font-size:12px; padding:6px 12px; border-radius:8px;}
+.cmp-top{display:flex; justify-content:center; gap:30px; align-items:center; flex-wrap:wrap; max-width:900px; margin:0 auto;}
+.cmp-top .cmp{flex:1 1 440px; margin:0;}
+.cmp-top img.pic{width:260px; border-radius:28px; object-fit:cover; aspect-ratio:3/4; object-position:center 25%; box-shadow:var(--shadow);}
+@media(max-width:900px){.cmp-top img.pic{display:none;}}
+.cmp thead th.us img{width:54px; height:auto; margin:0 auto 6px; background:#fff; border-radius:50%; padding:6px; object-fit:contain; aspect-ratio:1/1;}
+/* barra fija de compra en todas las pantallas */
+.sticky-buy{display:flex; justify-content:center; gap:16px; padding-top:10px;}
+.sticky-buy .in{display:flex; align-items:center; gap:14px; width:100%; max-width:1160px;}
+.sticky-buy .th{width:48px; height:48px; border-radius:12px; background:#E9E2F4; object-fit:contain; padding:4px; flex:none;}
+.sticky-buy .nm{font-weight:700; color:var(--indigo); font-size:15px; line-height:1.15;}
+.sticky-buy .nm small{display:block; font-weight:500; color:var(--text-muted); font-size:12px;}
+.sticky-buy .pr{flex:none; text-align:right;} .sticky-buy .pr s{display:inline; margin-right:8px;}
+.wa-float{bottom:calc(88px + env(safe-area-inset-bottom,0px));}
+@media(max-width:560px){.sticky-buy .nm{display:none;} .sticky-buy .th{display:none;} .sticky-buy .in{gap:10px;} .sticky-buy .pr{text-align:left; flex:1;}}
 html,body{overflow-x:hidden;}
 /* === carrito, modales y FAQ (reutilizados del sitio actual) === */
 .modal-icon{display:inline-block; width:22px; height:26px; vertical-align:middle; margin-right:8px; background-image:var(--logo-mark); background-size:contain; background-repeat:no-repeat; background-position:center;}
@@ -489,10 +535,16 @@ html,body{overflow-x:hidden;}
           <div><b>Recíbela en ~15 días</b> en toda Colombia.<br><span style="color:var(--text-muted)">El costo del envío lo pagas tú y se confirma antes de pagar.</span></div>
         </div>
 
-        <div class="mini-trust">
-          <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9588F" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg>Devolución 60 días</div>
-          <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9588F" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>Pago seguro Bold</div>
-          <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9588F" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Marcado CE</div>
+        <div class="tiles">
+          <div class="tile t1"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2B2438" stroke-width="1.8"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>Calor y masaje suave</div>
+          <div class="tile t2"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2B2438" stroke-width="1.8"><path d="M3 18v-2M8 18v-6M13 18v-4M18 18V8M21 18H3"/></svg>3 modos y 30 niveles</div>
+          <div class="tile t3"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2B2438" stroke-width="1.8"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>Portátil y sin cables</div>
+          <div class="tile t4"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2B2438" stroke-width="1.8"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg>Devolución en 60 días</div>
+        </div>
+        <div class="mini-acc">
+          <div class="faq-item"><button class="faq-q">📦 ¿Qué recibiré al comprar? <span class="plus">+</span></button><div class="faq-a"><p>Tu dispositivo Flora con batería recargable, 4 pares de electrodos originales (uno por trimestre) y el código de acceso a tu guía personal.</p></div></div>
+          <div class="faq-item"><button class="faq-q">🌸 ¿Cómo se usa? <span class="plus">+</span></button><div class="faq-a"><p>Pega el parche de gel, ubica el pad en el abdomen o la espalda baja y enciende. Empiezas en intensidad 0 y subes poco a poco. Tu guía te sugiere el modo según tu dolor.</p></div></div>
+          <div class="faq-item"><button class="faq-q">↩️ ¿Puedo devolverla? <span class="plus">+</span></button><div class="faq-a"><p>Si en 60 días no te funciona, la devuelves en buen estado con sus electrodos originales y te regresamos el valor del producto. El costo del envío lo paga la clienta y no se reembolsa.</p></div></div>
         </div>
         <p class="disclaimer">Flora es un dispositivo de bienestar y masaje. No diagnostica, no trata enfermedades y no reemplaza la atención médica. Los resultados pueden variar de una mujer a otra.</p>
       </div>
@@ -510,7 +562,7 @@ html,body{overflow-x:hidden;}
 </div>
 
 <!-- ============ EMPATÍA ============ -->
-<section class="story" id="historia">
+<section class="story blk" id="historia">
   <div class="wrap story-grid">
     <div class="story-img reveal"><img src="assets/editorial-photo.jpg" alt="Mujer usando Flora" loading="lazy"></div>
     <div class="reveal">
@@ -544,7 +596,7 @@ html,body{overflow-x:hidden;}
 </section>
 
 <!-- ============ CÓMO FUNCIONA ============ -->
-<section class="how" id="como-funciona">
+<section class="how blk" id="como-funciona">
   <div class="wrap how-grid">
     <div class="how-vid reveal">
       <video src="assets/como-se-usa.mp4" poster="assets/como-se-usa-poster.jpg" controls playsinline preload="none"></video>
@@ -592,12 +644,12 @@ html,body{overflow-x:hidden;}
 </section>
 
 <!-- ============ COMPARATIVA ============ -->
-<section style="background:var(--blush)">
+<section class="yel">
   <div class="wrap">
     <div class="sec-head reveal"><span class="eyebrow">La diferencia</span><h2>No todas las alternativas son iguales</h2></div>
-    <div class="cmp reveal">
+    <div class="cmp-top reveal"><div class="cmp">
       <table>
-        <thead><tr><th></th><th class="us">Flora</th><th>Pastillas</th><th>Genéricos</th></tr></thead>
+        <thead><tr><th></th><th class="us"><img src="assets/logo-mark.png" alt="">Flora</th><th>Pastillas</th><th>Genéricos</th></tr></thead>
         <tbody>
           <tr><td>Apoyo sin medicamentos</td><td class="us yes">✓</td><td class="no">✕</td><td class="yes">✓</td></tr>
           <tr><td>Guía de uso paso a paso</td><td class="us yes">✓</td><td class="no">✕</td><td class="no">✕</td></tr>
@@ -605,6 +657,7 @@ html,body{overflow-x:hidden;}
           <tr><td>Soporte por WhatsApp</td><td class="us yes">✓</td><td class="no">✕</td><td class="no">✕</td></tr>
         </tbody>
       </table>
+    </div><img class="pic" src="assets/editorial-photo.jpg" alt="Mujer usando Flora" loading="lazy">
     </div>
   </div>
 </section>
@@ -623,7 +676,7 @@ html,body{overflow-x:hidden;}
 </section>
 
 <!-- ============ SEGURIDAD ============ -->
-<section class="safe">
+<section class="safe blk">
   <div class="wrap">
     <div class="sec-head reveal"><span class="eyebrow">Tu tranquilidad</span><h2>Úsala con confianza y cuidado</h2><p>Tu seguridad es lo primero.</p></div>
     <div class="safe-grid">
@@ -642,7 +695,7 @@ html,body{overflow-x:hidden;}
 </section>
 
 <!-- ============ GARANTÍA ============ -->
-<section class="guar">
+<section class="guar blk">
   <div class="wrap reveal">
     <div class="badge60"><b>60</b><span>DÍAS</span></div>
     <h2>Si no te funciona, la devuelves</h2>
@@ -653,10 +706,11 @@ html,body{overflow-x:hidden;}
 </section>
 
 <!-- ============ FAQ ============ -->
-<section id="faq">
+<section id="faq" class="faqbox">
   <div class="wrap">
-    <div class="section-head reveal"><span class="eyebrow">Preguntas frecuentes</span><h2>Todo lo que quieres saber</h2></div>
+    <div class="reveal"><h2>¿Te quedó alguna duda?</h2><p>Resolvemos las que más nos preguntan. Si la tuya no está, escríbenos y te ayudamos.</p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/573180556641?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20Flora%20%F0%9F%8C%B8">Chatea con nosotros</a></div>
     <div class="faq-list reveal">
+      <div class="faq-item">
         <button class="faq-q">¿Qué es Flora? <span class="plus">+</span></button>
         <div class="faq-a"><p>Flora es un dispositivo de bienestar con calor suave y masaje de baja intensidad, pensado para acompañarte en tus días de cólico. Viene con una guía personal que te enseña a usarlo, te pregunta cómo vas y recuerda la configuración que mejor te funciona. Es un apoyo de bienestar y no reemplaza la atención médica.</p></div>
       </div>
@@ -693,12 +747,11 @@ html,body{overflow-x:hidden;}
         <div class="faq-a"><p>Si en 60 días no te funciona, puedes devolver el dispositivo en buen estado, con sus electrodos originales, y te regresamos el valor del producto. El costo del envío lo paga la clienta y no se reembolsa. <a href="#" onclick="openModal('modal-garantia', event)" style="color:var(--mauve); font-weight:600;">Ver todos los detalles →</a></p></div>
       </div>
     </div>
-    </div>
   </div>
 </section>
 
 <!-- ============ CIERRE ============ -->
-<section class="final">
+<section class="final blk">
   <div class="wrap reveal">
     <h2>Tu próximo mes puede sentirse distinto</h2>
     <p>Calor, masaje y una guía que te acompaña. Envíos a toda Colombia y devolución en 60 días si no te funciona.</p>
@@ -717,15 +770,18 @@ html,body{overflow-x:hidden;}
       <div><h4>Ayuda</h4><a href="#faq">Preguntas frecuentes</a><a href="aprende/">Aprende con Flora</a><a href="guia/">Mi guía personal</a><a target="_blank" rel="noopener" href="https://wa.me/573180556641?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20Flora">WhatsApp</a></div>
       <div><h4>Políticas</h4><a onclick="openModal('modal-garantia', event)">Devoluciones y garantía</a><a onclick="openModal('modal-privacidad', event)">Privacidad de datos</a><a onclick="openModal('modal-terminos', event)">Términos y condiciones</a></div>
     </div>
-    <div class="foot-bot"><span>© 2026 FloraTens. Todos los derechos reservados.</span><span>Hecho con 🌸 en Colombia</span></div>
+    <div class="foot-bot"><span>© 2026 FloraTens. Todos los derechos reservados.</span><div class="pay"><span>Visa</span><span>Mastercard</span><span>PSE</span><span>Bold</span></div></div>
   </div>
 </footer>
 
 <!-- barra de compra móvil -->
-<div class="sticky-buy" id="stickyBuy">
-  <div class="pr"><b id="stkPrice">$250.000</b><s>$380.000</s></div>
+<div class="sticky-buy" id="stickyBuy"><div class="in">
+  <img class="th" src="assets/device-photo.png" alt="">
+  <div class="nm">Flora<small>Calor y masaje para tus días de cólico</small></div>
+  <div style="flex:1"></div>
+  <div class="pr"><s>$380.000</s><b id="stkPrice">$250.000</b></div>
   <button class="btn btn-pink" onclick="buyNow()">Comprar ahora</button>
-</div>
+</div></div>
 
 <a class="wa-float" href="https://wa.me/573180556641?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20Flora%20%F0%9F%8C%B8" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.3A8.9 8.9 0 0 0 3.2 16.8L2 22l5.3-1.4A8.9 8.9 0 0 0 12 21.9a8.9 8.9 0 0 0 5.6-15.6ZM12 20a7.1 7.1 0 0 1-3.6-1l-.3-.2-3.1.8.8-3-.2-.3A7.1 7.1 0 1 1 12 20Z"/></svg><span>¿Dudas? Escríbenos</span></a>
 
