@@ -67,7 +67,7 @@ header nav{max-width:1160px; margin:0 auto; padding:10px 20px; display:flex; ali
 .gal-badge{position:absolute; left:14px; top:14px; z-index:3; background:var(--pink); color:#fff; font-weight:700; font-size:12.5px; padding:6px 13px; border-radius:100px;}
 .gal-arrow{position:absolute; top:50%; transform:translateY(-50%); z-index:3; width:40px; height:40px; border-radius:50%; border:none; background:rgba(255,255,255,.9); color:var(--indigo); font-size:20px; cursor:pointer; box-shadow:0 4px 12px rgba(59,53,116,.15);}
 .gal-arrow.l{left:12px} .gal-arrow.r{right:12px}
-.thumbs{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:12px;}
+.thumbs{display:grid; grid-template-columns:repeat(5,1fr); gap:8px; margin-top:12px;}
 .thumb{border:2px solid transparent; border-radius:14px; overflow:hidden; padding:0; background:linear-gradient(160deg,#F6EAF3,#EDE3F6); aspect-ratio:1/1; cursor:pointer; display:flex; align-items:center; justify-content:center; position:relative;}
 .thumb.on{border-color:var(--indigo);}
 .thumb img{width:100%; height:100%; object-fit:cover;}
@@ -288,7 +288,7 @@ header{background:rgba(244,240,250,.94); border-bottom:none;}
 .cmp-top .cmp{flex:1 1 440px; margin:0;}
 .cmp-top img.pic{width:260px; border-radius:28px; object-fit:cover; aspect-ratio:3/4; object-position:center 25%; box-shadow:var(--shadow);}
 @media(max-width:900px){.cmp-top img.pic{display:none;}}
-.cmp thead th.us img{width:54px; height:auto; margin:0 auto 6px; background:#fff; border-radius:50%; padding:6px; object-fit:contain; aspect-ratio:1/1;}
+.cmp .gb{mix-blend-mode:multiply; width:76px; height:56px; object-fit:contain; margin:0 auto 4px;} .cmp .gi{display:block; margin:0 auto 4px;} .cmp thead th.us img{width:54px; height:auto; margin:0 auto 6px; background:#fff; border-radius:50%; padding:6px; object-fit:contain; aspect-ratio:1/1;}
 /* barra fija de compra en todas las pantallas */
 .sticky-buy{display:flex; justify-content:center; gap:16px; padding-top:10px;}
 .sticky-buy .in{display:flex; align-items:center; gap:14px; width:100%; max-width:1160px;}
@@ -463,15 +463,17 @@ html,body{overflow-x:hidden;}
           <button class="gal-arrow l" aria-label="Anterior" onclick="galGo(-1)">‹</button>
           <button class="gal-arrow r" aria-label="Siguiente" onclick="galGo(1)">›</button>
           <div class="slide on"><img class="dev" src="assets/device-photo.png" alt="Dispositivo Flora" width="913" height="399"></div>
+          <div class="slide"><img class="cover" style="object-fit:contain; object-position:center" src="assets/como-funciona-flora.png" alt="Cómo funciona Flora" loading="lazy"></div>
           <div class="slide"><img class="cover" src="assets/editorial-photo.jpg" alt="Flora puesta en el abdomen" loading="lazy"></div>
           <div class="slide"><img class="dev" src="assets/electrode-photo.png" alt="Electrodos originales Flora" loading="lazy"></div>
           <div class="slide"><video id="galVid" src="assets/como-se-usa.mp4" poster="assets/como-se-usa-poster.jpg" controls playsinline preload="none"></video></div>
         </div>
         <div class="thumbs" id="thumbs">
           <button class="thumb on" onclick="galSet(0)" aria-label="Foto 1"><img class="dev" src="assets/device-photo.png" alt=""></button>
-          <button class="thumb" onclick="galSet(1)" aria-label="Foto 2"><img src="assets/editorial-photo.jpg" alt="" loading="lazy"></button>
-          <button class="thumb" onclick="galSet(2)" aria-label="Foto 3"><img class="dev" src="assets/electrode-photo.png" alt="" loading="lazy"></button>
-          <button class="thumb" onclick="galSet(3)" aria-label="Video"><img src="assets/como-se-usa-poster.jpg" alt="" loading="lazy"><span class="play">▶</span></button>
+          <button class="thumb" onclick="galSet(1)" aria-label="Cómo funciona"><img src="assets/como-funciona-flora.png" alt="" loading="lazy"></button>
+          <button class="thumb" onclick="galSet(2)" aria-label="Foto 3"><img src="assets/editorial-photo.jpg" alt="" loading="lazy"></button>
+          <button class="thumb" onclick="galSet(3)" aria-label="Electrodos"><img class="dev" src="assets/electrode-photo.png" alt="" loading="lazy"></button>
+          <button class="thumb" onclick="galSet(4)" aria-label="Video"><img src="assets/como-se-usa-poster.jpg" alt="" loading="lazy"><span class="play">▶</span></button>
         </div>
       </div>
 
@@ -615,6 +617,7 @@ html,body{overflow-x:hidden;}
       <div style="margin-top:22px"><a href="#comprar" class="btn btn-pink">Quiero mi Flora</a></div>
     </div>
   </div>
+  <div class="wrap reveal" style="margin-top:36px;"><img src="assets/como-funciona-flora.png" alt="Cómo funciona Flora: pulsos suaves y calor, en 3 pasos" loading="lazy" style="max-width:640px; width:100%; margin:0 auto; border-radius:28px; box-shadow:var(--shadow);"></div>
 </section>
 
 <!-- ============ QUÉ INCLUYE ============ -->
@@ -649,8 +652,9 @@ html,body{overflow-x:hidden;}
     <div class="sec-head reveal"><span class="eyebrow">La diferencia</span><h2>No todas las alternativas son iguales</h2></div>
     <div class="cmp-top reveal"><div class="cmp">
       <table>
-        <thead><tr><th></th><th class="us"><img src="assets/logo-mark.png" alt="">Flora</th><th>Pastillas</th><th>Genéricos</th></tr></thead>
+        <thead><tr><th></th><th class="us"><img src="assets/logo-mark.png" alt="">Flora</th><th><svg class="gi" viewBox="0 0 64 40" width="64" height="40" fill="none" stroke="#79728A" stroke-width="2.2" stroke-linecap="round"><rect x="10" y="12" width="44" height="16" rx="8" fill="#E9E2F4" transform="rotate(-20 32 20)"/><path d="M30 10l8 20" transform="rotate(-20 32 20)"/></svg><br>Pastillas</th><th><img class="gb" src="assets/cinturon-generico.png" alt="Cinturón térmico genérico" loading="lazy"><br>Cinturones genéricos</th></tr></thead>
         <tbody>
+          <tr><td>Basada en la teoría de la compuerta del dolor</td><td class="us yes">✓</td><td class="no">✕</td><td class="no" style="font-size:12px">Usan vibración y calor</td></tr>
           <tr><td>Apoyo sin medicamentos</td><td class="us yes">✓</td><td class="no">✕</td><td class="yes">✓</td></tr>
           <tr><td>Guía de uso paso a paso</td><td class="us yes">✓</td><td class="no">✕</td><td class="no">✕</td></tr>
           <tr><td>Se ajusta a tu historial</td><td class="us yes">✓</td><td class="no">✕</td><td class="no">✕</td></tr>
@@ -1243,7 +1247,7 @@ html,body{overflow-x:hidden;}
     cur=(i+slides.length)%slides.length;
     slides.forEach(function(s,k){s.classList.toggle('on',k===cur);});
     thumbs.forEach(function(t,k){t.classList.toggle('on',k===cur);});
-    if(cur!==3){var v=document.getElementById('galVid'); if(v&&!v.paused) v.pause();}
+    if(cur!==4){var v=document.getElementById('galVid'); if(v&&!v.paused) v.pause();}
   };
   window.galGo=function(d){galSet(cur+d);};
   var sx=null, gm=document.getElementById('galMain');
