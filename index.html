@@ -3,1105 +3,660 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Flora — Calor y calma para tus días de cólico | FloraTens</title>
-<meta name="description" content="Flora: dispositivo de bienestar con calor suave y masaje para acompañarte en tus días de cólico menstrual, con guía personal incluida. Envíos a toda Colombia.">
+<title>Flora — Calor y masaje suave para tus días de cólico | FloraTens</title>
+<meta name="description" content="Flora: dispositivo de bienestar con calor suave y masaje para acompañarte en tus días de cólico menstrual, con guía personal incluida. Envíos a toda Colombia y devolución en 60 días si no te funciona.">
+<meta property="og:title" content="Flora — Calor y calma para tus días de cólico">
+<meta property="og:description" content="Calor suave + masaje + guía personal. Envíos a toda Colombia. Si no te funciona, devolución en 60 días.">
+<meta property="og:image" content="https://floratens.com/assets/editorial-photo.jpg">
 <link rel="icon" type="image/png" href="assets/logo-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Quicksand:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --indigo:#3B3574;
-    --indigo-dark:#2B2438;
-    --mauve:#B98FB0;
-    --mauve-light:#E8D6E2;
-    --blush:#FBF3F6;
-    --paper:#FFFDFB;
-    --sage:#98AC86;
-    --sage-light:#E4EADD;
-    --text-muted:#79728A;
-    --shadow: 0 10px 30px rgba(59,53,116,0.08);
-    --logo-mark: url('assets/logo-mark.png');
-  }
-  *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{
-    margin:0;
-    font-family:'Inter',sans-serif;
-    color:var(--indigo-dark);
-    background:var(--paper);
-    -webkit-font-smoothing:antialiased;
-  }
-  h1,h2,h3{font-family:'Fraunces',serif; margin:0; font-weight:500;}
-  .accent{font-style:italic; color:var(--mauve); font-weight:400;}
-  a{text-decoration:none; color:inherit;}
-  img{max-width:100%; display:block;}
-  .wrap{max-width:1180px; margin:0 auto; padding:0 28px;}
-  section{padding:96px 0;}
+:root{
+  --indigo:#3B3574; --indigo-dark:#2B2438; --mauve:#B98FB0; --mauve-light:#E8D6E2;
+  --blush:#FBF3F6; --paper:#FFFDFB; --sage:#98AC86; --sage-light:#E4EADD;
+  --text-muted:#79728A; --pink:#D9588F; --lav:#EFE3F2; --wa:#1F9E54;
+  --shadow:0 10px 30px rgba(59,53,116,0.08);
+  --logo-mark:url('assets/logo-mark.png');
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{margin:0; font-family:'Inter',sans-serif; color:var(--indigo-dark); background:var(--paper); -webkit-font-smoothing:antialiased; line-height:1.5;}
+h1,h2,h3{font-family:'Fraunces',serif; margin:0; font-weight:500; text-wrap:balance;}
+a{text-decoration:none; color:inherit;}
+img{max-width:100%; display:block;}
+button{font-family:inherit;}
+.wrap{max-width:1160px; margin:0 auto; padding:0 20px;}
+section{padding:64px 0;}
+.eyebrow{display:inline-block; font-size:12px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:#6B3F8F;}
+.sec-head{text-align:center; max-width:640px; margin:0 auto 38px;}
+.sec-head h2{font-size:34px; line-height:1.15; color:var(--indigo-dark); margin-top:8px;}
+.sec-head p{color:var(--text-muted); font-size:16px; margin:12px 0 0;}
+.btn{display:inline-flex; align-items:center; justify-content:center; gap:8px; background:var(--indigo); color:#fff; border:none; border-radius:100px; padding:15px 28px; font-weight:700; font-size:15px; cursor:pointer; transition:transform .2s, box-shadow .2s;}
+.btn:hover{transform:translateY(-2px); box-shadow:0 10px 22px rgba(59,53,116,.25);}
+.btn-pink{background:var(--pink);}
+.btn-wa{background:var(--wa);}
+.btn-line{background:#fff; color:var(--indigo); border:2px solid var(--indigo);}
+.btn-block{width:100%;}
 
-  /* ---------- NAV ---------- */
-  header{
-    position:sticky; top:0; z-index:100;
-    background:rgba(255,253,251,0.85);
-    backdrop-filter:blur(10px);
-    border-bottom:1px solid transparent;
-    transition:border-color .3s ease, box-shadow .3s ease;
-  }
-  header.scrolled{border-color:rgba(59,53,116,0.08); box-shadow:0 2px 20px rgba(59,53,116,0.05);}
-  nav{display:flex; align-items:center; justify-content:space-between; padding:18px 28px; max-width:1180px; margin:0 auto; gap:14px;}
-  .logo{display:flex; align-items:center; gap:8px; font-family:'Quicksand',sans-serif; font-weight:700; font-size:22px; color:var(--indigo); flex-shrink:0; min-width:0;}
-  .logo img{height:26px; width:auto; max-width:100%; display:block;}
-  .logo .tens{font-family:'Fraunces',serif; font-style:italic; font-weight:400; color:var(--mauve);}
-  .navlinks{display:flex; gap:36px; align-items:center;}
-  .navlinks a{font-size:14.5px; font-weight:500; color:var(--indigo-dark); opacity:.8; transition:opacity .2s;}
-  .navlinks a:hover{opacity:1;}
-  .btn{
-    display:inline-flex; align-items:center; gap:8px;
-    background:var(--indigo); color:#fff; border:none;
-    padding:13px 26px; border-radius:100px; font-family:'Inter',sans-serif;
-    font-weight:600; font-size:14.5px; cursor:pointer;
-    transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
-  }
-  .btn:hover{transform:translateY(-2px); box-shadow:0 8px 20px rgba(59,53,116,0.25);}
-  .btn-outline{background:transparent; color:var(--indigo); border:1.5px solid var(--indigo);}
-  .btn-outline:hover{background:var(--indigo); color:#fff;}
-  .menu-toggle{display:none; align-items:center; justify-content:center; width:40px; height:40px; flex-shrink:0; background:none; border:none; cursor:pointer; border-radius:50%; transition:background .2s;}
-  .menu-toggle:hover{background:var(--blush);}
+/* barra superior */
+.topbar{background:var(--indigo); color:#fff; font-size:13px; font-weight:600; text-align:center; padding:9px 16px; letter-spacing:.01em;}
+.topbar span{white-space:nowrap}
+/* header */
+header{position:sticky; top:0; z-index:80; background:rgba(255,253,251,.93); backdrop-filter:blur(10px); border-bottom:1px solid #F0E6EE;}
+header nav{max-width:1160px; margin:0 auto; padding:10px 20px; display:flex; align-items:center; gap:22px;}
+.logo img{height:30px; width:auto;}
+.navlinks{display:flex; gap:26px; margin-left:auto; font-size:14px; font-weight:600; color:var(--indigo-dark);}
+.navlinks a:hover{color:var(--pink);}
+.hdr-cta{padding:10px 20px; font-size:14px;}
+.cart-btn{margin-left:0 !important;}
+@media(max-width:820px){.navlinks,.hdr-cta{display:none;} .cart-btn{margin-left:auto !important;}}
 
-  /* ---------- HERO ---------- */
-  .hero{
-    position:relative; overflow:hidden;
-    padding:90px 0 60px;
-    background:
-      radial-gradient(circle at 85% 15%, rgba(185,143,176,0.18), transparent 45%),
-      radial-gradient(circle at 8% 80%, rgba(152,172,134,0.14), transparent 40%),
-      var(--blush);
-  }
-  .hero-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:60px; align-items:center;}
-  .eyebrow{
-    display:inline-flex; align-items:center; gap:8px;
-    font-size:12.5px; font-weight:600; letter-spacing:.08em; text-transform:uppercase;
-    color:var(--mauve); background:var(--mauve-light); padding:7px 16px; border-radius:100px;
-    margin-bottom:22px;
-  }
-  .hero h1{font-size:52px; line-height:1.12; color:var(--indigo-dark); letter-spacing:-0.01em;}
-  .hero p.lead{font-size:18px; line-height:1.6; color:var(--text-muted); margin:24px 0 34px; max-width:460px;}
-  .hero-ctas{display:flex; gap:14px; align-items:center; flex-wrap:wrap;}
-  .hero-note{margin-top:18px; font-size:13.5px; color:var(--text-muted);}
-  .hero-visual{position:relative; display:flex; justify-content:center; align-items:center; height:460px;}
-  .pulse-ring{
-    position:absolute; width:340px; height:340px; border-radius:50%;
-    border:1.5px solid rgba(185,143,176,0.35);
-    animation:pulse 3.2s ease-out infinite;
-  }
-  .pulse-ring.d2{animation-delay:1.1s;}
-  .pulse-ring.d3{animation-delay:2.2s;}
-  @keyframes pulse{
-    0%{transform:scale(0.7); opacity:0;}
-    30%{opacity:.7;}
-    100%{transform:scale(1.25); opacity:0;}
-  }
-  .device-card{
-    position:relative; z-index:2;
-    background:var(--paper); border-radius:28px; padding:40px;
-    box-shadow:var(--shadow); width:280px; text-align:center;
-  }
-  .mark-icon{width:110px; height:132px; margin:0 auto 12px; background-image:var(--logo-mark); background-size:contain; background-repeat:no-repeat; background-position:center;}
-  .product-logo-mark{width:88px; height:104px; background-image:var(--logo-mark); background-size:contain; background-repeat:no-repeat; background-position:center;}
-  .hero-product-photo{width:210px; height:auto; margin:0 auto 14px; display:block;}
-  .product-photo{width:82%; height:auto; display:block; margin:0 auto;}
-  .brand-stamp{position:absolute; bottom:12px; right:12px; width:34px; height:40px; background-image:var(--logo-mark); background-size:contain; background-repeat:no-repeat; background-position:center; opacity:.9;}
-  .electrode-photo{width:80%; height:auto; display:block; margin:0 auto;}
-  .modal-icon{display:inline-block; width:22px; height:26px; vertical-align:middle; margin-right:8px; background-image:var(--logo-mark); background-size:contain; background-repeat:no-repeat; background-position:center;}
-  .device-card .badge{
-    display:inline-block; margin-top:14px; font-size:12px; font-weight:600;
-    color:var(--sage); background:var(--sage-light); padding:5px 14px; border-radius:100px;
-  }
-  .authenticity-badge{position:absolute; top:-14px; right:-10px; z-index:3; background:#fff; border-radius:50%; width:64px; height:64px; box-shadow:var(--shadow); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px; border:1.5px solid var(--mauve-light);}
-  .authenticity-badge .mk{width:22px; height:26px; background-image:var(--logo-mark); background-size:contain; background-repeat:no-repeat; background-position:center;}
-  .authenticity-badge span{font-size:8px; font-weight:700; color:var(--indigo); text-transform:uppercase; letter-spacing:.03em;}
+/* producto */
+.pdp{padding:28px 0 56px; background:radial-gradient(60% 50% at 90% 0%, #EEE0F4 0, transparent 70%), radial-gradient(45% 40% at 0% 100%, #FBE4E2 0, transparent 70%), var(--paper);}
+.crumbs{font-size:12.5px; color:var(--text-muted); margin-bottom:18px;}
+.pdp-grid{display:grid; grid-template-columns:1.05fr 1fr; gap:46px; align-items:start;}
+.gal{position:sticky; top:84px; min-width:0;}
+.gal-main{position:relative; border-radius:28px; overflow:hidden; background:linear-gradient(160deg,#F6EAF3,#EDE3F6); aspect-ratio:1/1; box-shadow:var(--shadow); border:2px solid #fff;}
+.gal-main .slide{position:absolute; inset:0; opacity:0; transition:opacity .35s; display:flex; align-items:center; justify-content:center;}
+.gal-main .slide.on{opacity:1;}
+.slide img.dev{width:88%; height:auto; filter:drop-shadow(0 22px 24px rgba(59,53,116,.22));}
+.slide img.cover{width:100%; height:100%; object-fit:cover; object-position:center 30%;}
+.slide video{width:100%; height:100%; object-fit:cover; background:#000;}
+.gal-badge{position:absolute; left:14px; top:14px; z-index:3; background:var(--pink); color:#fff; font-weight:700; font-size:12.5px; padding:6px 13px; border-radius:100px;}
+.gal-arrow{position:absolute; top:50%; transform:translateY(-50%); z-index:3; width:40px; height:40px; border-radius:50%; border:none; background:rgba(255,255,255,.9); color:var(--indigo); font-size:20px; cursor:pointer; box-shadow:0 4px 12px rgba(59,53,116,.15);}
+.gal-arrow.l{left:12px} .gal-arrow.r{right:12px}
+.thumbs{display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:12px;}
+.thumb{border:2px solid transparent; border-radius:14px; overflow:hidden; padding:0; background:linear-gradient(160deg,#F6EAF3,#EDE3F6); aspect-ratio:1/1; cursor:pointer; display:flex; align-items:center; justify-content:center; position:relative;}
+.thumb.on{border-color:var(--indigo);}
+.thumb img{width:100%; height:100%; object-fit:cover;}
+.thumb img.dev{object-fit:contain; padding:6px;}
+.thumb .play{position:absolute; width:26px; height:26px; border-radius:50%; background:rgba(59,53,116,.85); color:#fff; font-size:11px; display:flex; align-items:center; justify-content:center;}
 
-  /* ---------- TRUST BAR ---------- */
-  .trust{
-    background:var(--indigo); padding:26px 0;
-  }
-  .trust .wrap{display:flex; justify-content:space-between; flex-wrap:wrap; gap:20px;}
-  .trust-item{display:flex; align-items:center; gap:10px; color:#fff; font-size:13.5px; font-weight:500; flex:1; min-width:200px; justify-content:center;}
-  .trust-item svg{flex-shrink:0; opacity:.9;}
+.buy{min-width:0;}
+.tagline{display:inline-flex; align-items:center; gap:8px; background:var(--lav); color:#6B3F8F; font-size:12.5px; font-weight:700; padding:6px 14px; border-radius:100px;}
+.buy h1{font-size:38px; line-height:1.1; margin:14px 0 10px; color:var(--indigo-dark);}
+.buy h1 em{color:var(--mauve); font-weight:400;}
+.sub{font-size:16.5px; color:var(--text-muted); margin:0 0 18px;}
+.bullets{list-style:none; padding:0; margin:0 0 20px; display:grid; gap:10px;}
+.bullets li{display:flex; gap:11px; align-items:flex-start; font-size:15px;}
+.bullets li svg{flex:none; margin-top:2px;}
+.price-box{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; margin:6px 0 4px;}
+.price-box .now{font-family:'Fraunces',serif; font-size:40px; color:var(--indigo); font-weight:600; line-height:1;}
+.price-box .was{color:var(--text-muted); text-decoration:line-through; font-size:17px;}
+.price-box .off{background:var(--pink); color:#fff; font-weight:700; font-size:12.5px; padding:5px 11px; border-radius:100px;}
+.cuotas{font-size:13.5px; color:var(--text-muted); margin:0 0 16px;}
+.cuotas b{color:var(--indigo-dark);}
+.stock{display:inline-block; background:var(--sage); color:#fff; font-size:12px; font-weight:700; padding:4px 11px; border-radius:100px; margin-bottom:14px;}
+.offers{display:grid; gap:10px; margin:0 0 16px;}
+.offer{position:relative; display:flex; align-items:center; gap:14px; background:#fff; border:2px solid #EADFEA; border-radius:18px; padding:14px 16px; cursor:pointer; transition:border-color .2s, box-shadow .2s;}
+.offer input{position:absolute; opacity:0; pointer-events:none;}
+.offer .dot{flex:none; width:22px; height:22px; border-radius:50%; border:2px solid #CDBBCB; display:flex; align-items:center; justify-content:center;}
+.offer .dot::after{content:""; width:10px; height:10px; border-radius:50%; background:var(--indigo); transform:scale(0); transition:transform .2s;}
+.offer:has(input:checked){border-color:var(--indigo); box-shadow:0 8px 20px rgba(59,53,116,.12); background:#FCF8FD;}
+.offer:has(input:checked) .dot{border-color:var(--indigo);}
+.offer:has(input:checked) .dot::after{transform:scale(1);}
+.offer:has(input:focus-visible){outline:3px solid var(--mauve); outline-offset:2px;}
+.offer .t{flex:1; min-width:0;}
+.offer .t b{display:block; font-size:15px;}
+.offer .t span{font-size:12.5px; color:var(--text-muted);}
+.offer .p{text-align:right; font-family:'Fraunces',serif; font-size:19px; color:var(--indigo); font-weight:600; line-height:1.1;}
+.offer .p s{display:block; font-family:'Inter',sans-serif; font-weight:400; font-size:12px; color:var(--text-muted);}
+.offer .ribbon{position:absolute; top:-10px; right:14px; background:var(--indigo); color:#fff; font-size:11px; font-weight:700; padding:3px 10px; border-radius:100px;}
+.cta-stack{display:grid; gap:10px;}
+.cta-main{font-size:17px; padding:18px 24px;}
+.secure{display:flex; flex-wrap:wrap; justify-content:center; gap:8px 18px; margin-top:14px; font-size:12.5px; color:var(--text-muted);}
+.secure span{display:inline-flex; align-items:center; gap:6px;}
+.deliv{display:flex; gap:12px; align-items:center; background:var(--blush); border:1px solid #F0E0EA; border-radius:16px; padding:12px 14px; margin-top:16px; font-size:13.5px;}
+.deliv svg{flex:none}
+.mini-trust{display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:16px;}
+.mini-trust div{text-align:center; background:#fff; border:1px solid #F0E6EE; border-radius:16px; padding:12px 6px; font-size:12px; font-weight:600; color:var(--indigo-dark);}
+.mini-trust svg{margin:0 auto 6px;}
+.disclaimer{font-size:11.5px; color:var(--text-muted); margin-top:14px; line-height:1.5;}
 
-  /* ---------- SECTION HEADERS ---------- */
-  .section-head{max-width:600px; margin:0 auto 56px; text-align:center;}
-  .section-head .eyebrow{background:none; padding:0; color:var(--mauve); margin-bottom:14px;}
-  .section-head h2{font-size:36px; color:var(--indigo-dark); line-height:1.25;}
-  .section-head p{color:var(--text-muted); font-size:16px; margin-top:14px; line-height:1.6;}
+.proof{display:flex; align-items:center; gap:12px; background:#fff; border:1px solid #EFE3F1; border-radius:100px; padding:7px 16px 7px 8px; margin:0 0 18px; width:fit-content; max-width:100%; box-shadow:0 6px 16px rgba(59,53,116,.07); transition:transform .2s;}
+.proof:hover{transform:translateY(-2px);}
+.proof .av{display:flex; flex:none;}
+.proof .av img{width:38px; height:38px; border-radius:50%; object-fit:cover; object-position:center 22%; border:2px solid #fff; margin-left:-10px; background:#EDE3F6;}
+.proof .av img:first-child{margin-left:0;}
+.proof .tx{font-size:13px; line-height:1.3; color:var(--indigo-dark); min-width:0;}
+.proof .tx b{display:block; font-size:13.5px;}
+.proof .tx span{color:#6B3F8F; font-weight:600;}
+.promo{display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; background:linear-gradient(90deg,#FDE9F1,#F3E6FA); border:1.5px dashed var(--pink); border-radius:16px; padding:11px 14px; margin:0 0 14px; font-size:13.5px;}
+.promo b{color:var(--pink); font-size:14px;}
+.cd{display:flex; gap:6px;}
+.cd div{background:#fff; border-radius:10px; padding:5px 8px; text-align:center; min-width:46px; line-height:1.1; box-shadow:0 3px 8px rgba(59,53,116,.08);}
+.cd strong{display:block; font-family:'Fraunces',serif; font-size:17px; color:var(--indigo);}
+.cd small{font-size:10px; color:var(--text-muted); text-transform:uppercase; letter-spacing:.04em;}
+/* franja */
+.strip{background:linear-gradient(90deg,#3B3574,#5B3E96); color:#fff; padding:20px 0;}
+.strip .wrap{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; text-align:center;}
+.strip div{font-size:13.5px; font-weight:600; display:flex; align-items:center; justify-content:center; gap:9px;}
+@media(max-width:820px){.strip .wrap{grid-template-columns:1fr 1fr;}}
 
-  /* ---------- COMO FUNCIONA ---------- */
-  .steps{display:grid; grid-template-columns:repeat(4,1fr); gap:0; position:relative;}
-  .steps::before{
-    content:""; position:absolute; top:38px; left:12.5%; right:12.5%; height:2px;
-    background:repeating-linear-gradient(90deg, var(--mauve-light) 0 10px, transparent 10px 18px);
-  }
-  .step{position:relative; text-align:center; padding:0 24px;}
-  .step-num{
-    width:76px; height:76px; border-radius:50%; background:var(--paper); border:2px solid var(--mauve-light);
-    display:flex; align-items:center; justify-content:center; margin:0 auto 24px; position:relative; z-index:2;
-    font-family:'Fraunces',serif; font-style:italic; font-size:26px; color:var(--mauve);
-  }
-  .step h3{font-size:19px; margin-bottom:10px; color:var(--indigo-dark);}
-  .step p{font-size:14.5px; color:var(--text-muted); line-height:1.6;}
+/* empatía */
+.story{background:var(--blush);}
+.story-grid{display:grid; grid-template-columns:.9fr 1.1fr; gap:40px; align-items:center;}
+.story-img{border-radius:28px; overflow:hidden; aspect-ratio:4/5; box-shadow:var(--shadow);}
+.story-img img{width:100%; height:100%; object-fit:cover; object-position:center 25%;}
+.story h2{font-size:34px; line-height:1.15; margin:8px 0 16px;}
+.story p{font-size:16.5px; color:#5A5370; margin:0 0 14px;}
+.pains{display:grid; gap:10px; margin:18px 0 22px; padding:0; list-style:none;}
+.pains li{display:flex; gap:10px; font-size:15.5px; background:#fff; border-radius:14px; padding:12px 14px; border:1px solid #F0E0EA;}
+.pains li::before{content:"♡"; color:var(--pink); font-weight:700;}
 
-  /* ---------- PRODUCTO ---------- */
-  .shop{background:var(--blush);}
-  .product-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:26px;}
-  .product-card{
-    background:var(--paper); border-radius:22px; overflow:hidden; box-shadow:var(--shadow);
-    display:flex; flex-direction:column; transition:transform .25s ease, box-shadow .25s ease;
-    scroll-margin-top:90px;
-  }
-  .product-card:hover{transform:translateY(-6px); box-shadow:0 20px 40px rgba(59,53,116,0.14);}
-  .product-card.featured{border:2px solid var(--mauve);}
-  .product-media{
-    height:200px; display:flex; align-items:center; justify-content:center;
-    background:linear-gradient(160deg, var(--mauve-light), var(--blush));
-    position:relative;
-  }
-  .product-media .tag{
-    position:absolute; top:16px; left:16px; background:var(--indigo); color:#fff;
-    font-size:11px; font-weight:600; padding:5px 12px; border-radius:100px; letter-spacing:.03em;
-  }
-  .product-body{padding:26px; display:flex; flex-direction:column; gap:6px; flex:1;}
-  .product-body h3{font-size:19px; color:var(--indigo-dark);}
-  .product-body p{font-size:13.5px; color:var(--text-muted); line-height:1.55; margin:6px 0 16px; flex:1;}
-  .price-row{display:flex; align-items:center; justify-content:space-between;}
-  .price{font-family:'Fraunces',serif; font-size:22px; color:var(--indigo);}
-  .price small{font-family:'Inter',sans-serif; font-size:12px; color:var(--text-muted); font-weight:500;}
-  .add-btn{
-    background:var(--indigo-dark); color:#fff; border:none; padding:9px 18px; border-radius:100px;
-    font-size:13px; font-weight:600; cursor:pointer; transition:background .2s;
-  }
-  .add-btn:hover{background:var(--indigo);}
+/* beneficios */
+.ben-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+.ben{background:#fff; border:2px solid #EFE3F1; border-radius:26px; padding:28px 24px; box-shadow:var(--shadow);}
+.ben .ic{width:52px; height:52px; border-radius:16px; background:var(--lav); display:flex; align-items:center; justify-content:center; margin-bottom:16px;}
+.ben h3{font-size:19px; margin-bottom:8px;}
+.ben p{font-size:14.5px; color:var(--text-muted); margin:0;}
 
-  /* ---------- CARRITO ---------- */
-  .cart-btn{
+/* cómo funciona */
+.how{background:linear-gradient(180deg,#F6EEF8,#FBF3F6);}
+.how-grid{display:grid; grid-template-columns:1fr 1fr; gap:44px; align-items:center;}
+.how-vid{max-width:330px; margin:0 auto; width:100%;}
+.how-vid video{width:100%; border-radius:26px; box-shadow:var(--shadow); aspect-ratio:9/16; object-fit:cover; background:#000; display:block;}
+.steps{display:grid; gap:18px;}
+.step{display:flex; gap:16px; align-items:flex-start; background:#fff; border-radius:22px; padding:18px 18px; border:2px solid #EFE3F1;}
+.step .n{flex:none; width:44px; height:44px; border-radius:50%; background:var(--indigo); color:#fff; font-family:'Fraunces',serif; font-size:20px; display:flex; align-items:center; justify-content:center;}
+.step h3{font-size:18px; margin-bottom:4px;}
+.step p{margin:0; font-size:14.5px; color:var(--text-muted);}
+
+/* qué incluye */
+.incl-grid{display:grid; grid-template-columns:1fr 1fr; gap:36px; align-items:center; background:#fff; border:2px solid #EFE3F1; border-radius:32px; padding:34px; box-shadow:var(--shadow);}
+.incl-img{background:linear-gradient(160deg,#F6EAF3,#EDE3F6); border-radius:24px; padding:20px; display:grid; gap:14px;}
+.incl-img img{width:100%; height:auto; filter:drop-shadow(0 14px 16px rgba(59,53,116,.18));}
+.incl-list{list-style:none; padding:0; margin:18px 0 22px; display:grid; gap:12px;}
+.incl-list li{display:flex; gap:12px; font-size:15.5px; align-items:flex-start;}
+.incl-list li svg{flex:none; margin-top:2px;}
+.specs{display:grid; grid-template-columns:1fr 1fr; gap:10px 16px; margin:0 0 22px; font-size:13.5px; color:var(--text-muted);}
+.specs div{display:flex; gap:8px; align-items:center;}
+
+/* comparativa */
+.cmp{max-width:760px; margin:0 auto; background:#fff; border-radius:26px; overflow:hidden; border:2px solid #EFE3F1; box-shadow:var(--shadow);}
+.cmp table{width:100%; border-collapse:collapse; font-size:14.5px;}
+.cmp th,.cmp td{padding:15px 12px; text-align:center; border-bottom:1px solid #F3EAF2;}
+.cmp th:first-child,.cmp td:first-child{text-align:left; padding-left:20px; font-weight:600;}
+.cmp thead th{background:var(--blush); font-size:13px;}
+.cmp thead th.us{background:var(--indigo); color:#fff;}
+.cmp td.us{background:#FCF8FD;}
+.cmp tr:last-child td{border-bottom:none;}
+.yes{color:#3E8E5B; font-weight:700;} .no{color:#B7A9B6;}
+
+/* testimonios */
+.vgrid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; max-width:960px; margin:0 auto;}
+.vcard video{width:100%; border-radius:24px; box-shadow:var(--shadow); aspect-ratio:9/16; object-fit:cover; background:#000; display:block;}
+.vcard p{text-align:center; margin:12px 0 0; font-size:13.5px; color:var(--text-muted);}
+.vcard b{display:block; color:var(--indigo-dark); font-size:14.5px;}
+.note{font-size:12.5px; color:var(--text-muted); text-align:center; margin:22px auto 0; max-width:560px;}
+
+/* seguridad */
+.safe{background:linear-gradient(180deg,#FBF3F6,#F1E8F6);}
+.safe-grid{display:grid; grid-template-columns:1fr 1fr; gap:22px; max-width:900px; margin:0 auto;}
+.safe-card{background:#fff; border-radius:24px; padding:26px; border:2px solid #EFE3F1;}
+.safe-card h3{font-size:18px; margin-bottom:14px;}
+.safe-card ul{list-style:none; padding:0; margin:0; display:grid; gap:10px;}
+.safe-card li{display:flex; gap:10px; font-size:14.5px;}
+.safe-card li::before{content:"♡"; color:var(--pink); font-weight:700;}
+
+/* garantía */
+.guar{background:linear-gradient(160deg,#3B3574,#5B3E96 60%,#8A5FB0); color:#fff; text-align:center;}
+.guar h2{font-size:34px; color:#fff; line-height:1.15;}
+.guar p{max-width:560px; margin:14px auto 24px; color:#E8D6E2; font-size:16px;}
+.guar .badge60{display:inline-flex; width:92px; height:92px; border-radius:50%; background:#fff; color:var(--indigo); align-items:center; justify-content:center; flex-direction:column; font-family:'Fraunces',serif; margin-bottom:16px; box-shadow:0 12px 30px rgba(0,0,0,.25);}
+.guar .badge60 b{font-size:32px; line-height:1;} .guar .badge60 span{font-size:12px; font-family:'Inter',sans-serif; font-weight:700;}
+.guar-link{display:block; margin-top:16px; color:#E8D6E2; font-size:13.5px; text-decoration:underline; background:none; border:none; cursor:pointer; margin-left:auto; margin-right:auto;}
+
+/* cierre */
+.final{background:linear-gradient(180deg,#FBF3F6,#F6EAF3); text-align:center;}
+.final h2{font-size:36px; line-height:1.15; margin-bottom:12px;}
+.final p{max-width:520px; margin:0 auto 22px; color:var(--text-muted);}
+.final .acts{display:flex; gap:12px; justify-content:center; flex-wrap:wrap;}
+
+/* footer */
+footer{background:var(--indigo-dark); color:#CDBFD0; padding:44px 0 90px; font-size:13.5px;}
+.foot-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:28px;}
+.foot-grid h4{color:#fff; font-size:13px; text-transform:uppercase; letter-spacing:.08em; margin:0 0 12px;}
+.foot-grid a{display:block; margin-bottom:8px; cursor:pointer;} .foot-grid a:hover{color:#fff;}
+.foot-logo img{height:30px; width:auto; filter:brightness(0) invert(1); opacity:.92; margin-bottom:12px;}
+.foot-bot{border-top:1px solid rgba(255,255,255,.12); margin-top:28px; padding-top:18px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; font-size:12.5px;}
+
+/* sticky móvil y WhatsApp */
+.sticky-buy{position:fixed; left:0; right:0; bottom:0; z-index:95; background:rgba(255,253,251,.97); backdrop-filter:blur(10px); border-top:1px solid #EADFEA; padding:10px max(14px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px)); display:none; align-items:center; gap:12px; transform:translateY(110%); transition:transform .3s;}
+.sticky-buy.show{transform:none;}
+.sticky-buy .pr{flex:1; min-width:0; line-height:1.15;}
+.sticky-buy .pr b{font-family:'Fraunces',serif; font-size:21px; color:var(--indigo);}
+.sticky-buy .pr s{display:block; font-size:12px; color:var(--text-muted);}
+.sticky-buy .btn{padding:14px 22px; font-size:15px;}
+.wa-float{position:fixed; right:max(16px,env(safe-area-inset-right,0px)); bottom:max(16px,env(safe-area-inset-bottom,0px)); z-index:90; display:flex; align-items:center; gap:8px; background:var(--wa); color:#fff; border-radius:100px; padding:13px 18px; font-weight:700; font-size:14.5px; box-shadow:0 12px 26px rgba(31,158,84,.38); transition:bottom .3s;}
+.wa-float:hover{filter:brightness(1.07);}
+.reveal{opacity:0; transform:translateY(22px); transition:opacity .7s ease, transform .7s ease;}
+.reveal.in{opacity:1; transform:none;}
+@media (prefers-reduced-motion:reduce){.reveal{transition:none; opacity:1; transform:none;}}
+
+@media(max-width:900px){
+  section{padding:48px 0;}
+  .pdp-grid,.story-grid,.how-grid,.incl-grid,.safe-grid{grid-template-columns:1fr; gap:26px;}
+  .gal{position:static;}
+  .buy h1{font-size:31px;}
+  .sec-head h2,.story h2,.guar h2,.final h2{font-size:28px;}
+  .ben-grid{grid-template-columns:1fr;}
+  .vgrid{grid-template-columns:1fr; max-width:320px;}
+  .incl-grid{padding:22px;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .sticky-buy{display:flex;}
+  .wa-float{bottom:calc(86px + env(safe-area-inset-bottom,0px)); padding:14px;}
+  .wa-float span{display:none;}
+  .topbar{font-size:12px; padding:8px 10px;} .topbar .x{display:none;}
+}
+@media(max-width:480px){.foot-grid{grid-template-columns:1fr;} .price-box .now{font-size:36px;} .specs{grid-template-columns:1fr;} .cmp th,.cmp td{padding:12px 6px; font-size:13px;} .cmp th:first-child,.cmp td:first-child{padding-left:12px;} .wrap{padding:0 16px;} header nav{padding:10px 16px;}}
+html,body{overflow-x:hidden;}
+/* === carrito, modales y FAQ (reutilizados del sitio actual) === */
+.modal-icon{display:inline-block; width:22px; height:26px; vertical-align:middle; margin-right:8px; background-image:var(--logo-mark); background-size:contain; background-repeat:no-repeat; background-position:center;}
+.cart-btn{
     position:relative; display:flex; align-items:center; justify-content:center;
     width:40px; height:40px; border-radius:50%; border:1.5px solid var(--mauve-light);
     background:var(--paper); cursor:pointer; transition:border-color .2s, transform .2s;
     flex-shrink:0;
   }
-  .cart-btn:hover{border-color:var(--mauve); transform:translateY(-1px);}
-  .cart-badge{
+.cart-btn:hover{border-color:var(--mauve); transform:translateY(-1px);}
+.cart-badge{
     position:absolute; top:-6px; right:-6px; background:var(--mauve); color:#fff;
     font-size:10.5px; font-weight:700; min-width:18px; height:18px; border-radius:50%;
     display:flex; align-items:center; justify-content:center; padding:0 4px;
     box-shadow:0 2px 6px rgba(59,53,116,0.25); transform:scale(0); transition:transform .2s ease;
   }
-  .cart-badge.show{transform:scale(1);}
-
-  .cart-overlay{
+.cart-badge.show{transform:scale(1);}
+.cart-overlay{
     position:fixed; inset:0; z-index:1100;
     background:rgba(43,36,56,0.5); backdrop-filter:blur(3px);
     opacity:0; visibility:hidden; transition:opacity .3s ease, visibility .3s ease;
   }
-  .cart-overlay.open{opacity:1; visibility:visible;}
-  .cart-drawer{
+.cart-overlay.open{opacity:1; visibility:visible;}
+.cart-drawer{
     position:absolute; top:0; right:0; height:100%; width:400px; max-width:92vw;
     background:var(--paper); box-shadow:-14px 0 40px rgba(43,36,56,0.25);
     display:flex; flex-direction:column;
     transform:translateX(100%); transition:transform .35s cubic-bezier(.4,0,.2,1);
   }
-  .cart-overlay.open .cart-drawer{transform:translateX(0);}
-  .cart-header{
+.cart-overlay.open .cart-drawer{transform:translateX(0);}
+.cart-header{
     display:flex; align-items:center; justify-content:space-between;
     padding:24px 26px; border-bottom:1px solid var(--mauve-light);
   }
-  .cart-header h3{font-size:20px; color:var(--indigo-dark);}
-  .cart-close{
+.cart-header h3{font-size:20px; color:var(--indigo-dark);}
+.cart-close{
     background:var(--blush); border:none; width:34px; height:34px; border-radius:50%;
     display:flex; align-items:center; justify-content:center; color:var(--indigo); cursor:pointer;
   }
-  .cart-items{flex:1; overflow-y:auto; padding:10px 26px;}
-  .cart-empty{text-align:center; padding:60px 20px; color:var(--text-muted);}
-  .cart-empty svg{margin-bottom:14px; opacity:.5;}
-  .cart-item{
+.cart-items{flex:1; overflow-y:auto; padding:10px 26px;}
+.cart-empty{text-align:center; padding:60px 20px; color:var(--text-muted);}
+.cart-empty svg{margin-bottom:14px; opacity:.5;}
+.cart-item{
     display:flex; gap:14px; padding:18px 0; border-bottom:1px solid var(--mauve-light);
   }
-  .cart-item-thumb{
+.cart-item-thumb{
     width:64px; height:64px; border-radius:14px; background:var(--blush); flex-shrink:0;
     display:flex; align-items:center; justify-content:center; overflow:hidden;
   }
-  .cart-item-thumb img{width:70%; height:70%; object-fit:contain;}
-  .cart-item-info{flex:1; min-width:0;}
-  .cart-item-info h4{font-size:14.5px; color:var(--indigo-dark); font-weight:600; margin:0 0 4px;}
-  .cart-item-unit{font-size:12px; color:var(--text-muted); margin:0 0 10px;}
-  .cart-item-row{display:flex; align-items:center; justify-content:space-between;}
-  .qty-control{display:flex; align-items:center; gap:10px; border:1px solid var(--mauve-light); border-radius:100px; padding:4px 6px;}
-  .qty-control button{
-    width:22px; height:22px; border-radius:50%; border:none; background:var(--blush);
-    color:var(--indigo); font-size:14px; font-weight:700; cursor:pointer; display:flex; align-items:center; justify-content:center;
-  }
-  .qty-control span{font-size:13px; font-weight:600; min-width:14px; text-align:center;}
-  .cart-item-price{font-family:'Fraunces',serif; font-size:15px; color:var(--indigo);}
-  .cart-item-remove{background:none; border:none; color:var(--text-muted); font-size:12px; cursor:pointer; text-decoration:underline; padding:0; margin-top:8px;}
-  .cart-footer{padding:22px 26px 26px; border-top:1px solid var(--mauve-light); background:var(--blush);}
-  .cart-shipping{padding:18px 26px; border-top:1px solid var(--mauve-light); background:var(--paper); display:none;}
-  .cart-shipping.show{display:block;}
-  .cart-shipping h4{font-size:13.5px; font-weight:700; color:var(--indigo-dark); margin-bottom:12px; display:flex; align-items:center; gap:6px;}
-  .cart-shipping-grid{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
-  .cart-shipping-grid .full-width{grid-column:1 / -1;}
-  .cart-shipping input{
+.cart-item-thumb img{width:70%; height:70%; object-fit:contain;}
+.cart-item-info{flex:1; min-width:0;}
+.cart-item-info h4{font-size:14.5px; color:var(--indigo-dark); font-weight:600; margin:0 0 4px;}
+.cart-item-unit{font-size:12px; color:var(--text-muted); margin:0 0 10px;}
+.cart-item-row{display:flex; align-items:center; justify-content:space-between;}
+.cart-item-price{font-family:'Fraunces',serif; font-size:15px; color:var(--indigo);}
+.cart-item-remove{background:none; border:none; color:var(--text-muted); font-size:12px; cursor:pointer; text-decoration:underline; padding:0; margin-top:8px;}
+.cart-footer{padding:22px 26px 26px; border-top:1px solid var(--mauve-light); background:var(--blush);}
+.cart-shipping{padding:18px 26px; border-top:1px solid var(--mauve-light); background:var(--paper); display:none;}
+.cart-shipping.show{display:block;}
+.cart-shipping h4{font-size:13.5px; font-weight:700; color:var(--indigo-dark); margin-bottom:12px; display:flex; align-items:center; gap:6px;}
+.cart-shipping-grid{display:grid; grid-template-columns:1fr 1fr; gap:10px;}
+.cart-shipping-grid .full-width{grid-column:1 / -1;}
+.cart-shipping input{
     width:100%; padding:10px 12px; border-radius:10px; border:1px solid var(--mauve-light);
     font-family:'Inter',sans-serif; font-size:13px; color:var(--indigo-dark); background:var(--paper);
   }
-  .cart-shipping input:focus{outline:2px solid var(--mauve); border-color:transparent;}
-  .cart-shipping input.invalid{border-color:#B94A48;}
-  .cart-shipping-note{font-size:11px; color:var(--text-muted); margin-top:8px;}
-  .cart-subtotal-row{display:flex; justify-content:space-between; align-items:baseline; margin-bottom:18px;}
-  .cart-subtotal-row span:first-child{font-size:14px; color:var(--text-muted); font-weight:600;}
-  .cart-subtotal-row span:last-child{font-family:'Fraunces',serif; font-size:24px; color:var(--indigo-dark);}
-  .cart-pay-btn{
+.cart-shipping input:focus{outline:2px solid var(--mauve); border-color:transparent;}
+.cart-shipping input.invalid{border-color:#B94A48;}
+.cart-shipping-note{font-size:11px; color:var(--text-muted); margin-top:8px;}
+.cart-subtotal-row{display:flex; justify-content:space-between; align-items:baseline; margin-bottom:18px;}
+.cart-subtotal-row span:first-child{font-size:14px; color:var(--text-muted); font-weight:600;}
+.cart-subtotal-row span:last-child{font-family:'Fraunces',serif; font-size:24px; color:var(--indigo-dark);}
+.cart-pay-btn{
     width:100%; background:var(--indigo); color:#fff; border:none; padding:15px; border-radius:100px;
     font-family:'Inter',sans-serif; font-weight:600; font-size:15px; cursor:pointer;
     display:flex; align-items:center; justify-content:center; gap:8px; transition:background .2s, transform .2s;
   }
-  .cart-pay-btn:hover{background:var(--indigo-dark); transform:translateY(-1px);}
-  .cart-pay-btn:disabled{opacity:.5; cursor:not-allowed; transform:none;}
-  .cart-alt-link{display:block; text-align:center; margin-top:14px; font-size:12.5px; color:var(--text-muted);}
-  .cart-alt-link a{color:var(--mauve); font-weight:600;}
-  .cart-secure-note{display:flex; align-items:center; justify-content:center; gap:6px; margin-top:14px; font-size:11px; color:var(--text-muted);}
-
-  /* ---------- COMUNIDAD ---------- */
-  .community{position:relative;}
-  /* ---------- COMUNIDAD (removido, estilos ya no usados) ---------- */
-  .community-banner{
-    margin-top:56px; background:var(--indigo); border-radius:26px; padding:48px 56px;
-    display:flex; align-items:center; justify-content:space-between; gap:30px; flex-wrap:wrap; color:#fff;
-  }
-  .community-banner h3{font-size:26px; max-width:420px; color:#fff;}
-  .community-banner p{color:var(--mauve-light); font-size:14.5px; margin-top:10px; max-width:420px;}
-
-  /* ---------- FAQ ---------- */
-  .faq-list{max-width:760px; margin:0 auto;}
-  .faq-item{border-bottom:1px solid var(--mauve-light);}
-  .faq-q{
+.cart-pay-btn:hover{background:var(--indigo-dark); transform:translateY(-1px);}
+.cart-pay-btn:disabled{opacity:.5; cursor:not-allowed; transform:none;}
+.cart-alt-link{display:block; text-align:center; margin-top:14px; font-size:12.5px; color:var(--text-muted);}
+.cart-alt-link a{color:var(--mauve); font-weight:600;}
+.cart-secure-note{display:flex; align-items:center; justify-content:center; gap:6px; margin-top:14px; font-size:11px; color:var(--text-muted);}
+.faq-list{max-width:760px; margin:0 auto;}
+.faq-item{border-bottom:1px solid var(--mauve-light);}
+.faq-q{
     width:100%; text-align:left; background:none; border:none; padding:22px 4px;
     display:flex; align-items:center; justify-content:space-between; cursor:pointer;
     font-family:'Fraunces',serif; font-size:17px; color:var(--indigo-dark);
   }
-  .faq-q .plus{font-size:22px; color:var(--mauve); transition:transform .3s ease; font-family:'Inter',sans-serif; font-weight:300;}
-  .faq-item.open .plus{transform:rotate(45deg);}
-  .faq-a{max-height:0; overflow:hidden; transition:max-height .35s ease;}
-  .faq-a p{padding:0 4px 22px; font-size:14.5px; color:var(--text-muted); line-height:1.65; max-width:640px;}
-
-  /* ---------- PREVENTA CTA ---------- */
-  .preventa{
-    background:linear-gradient(160deg, var(--indigo) 0%, #4a4290 100%);
-    color:#fff; border-radius:0; text-align:center;
-    position:relative; overflow:hidden;
-  }
-  .preventa .wrap{position:relative; z-index:2;}
-  .preventa h2{color:#fff; font-size:38px; max-width:600px; margin:0 auto;}
-  .preventa p{color:var(--mauve-light); font-size:16px; margin:18px auto 36px; max-width:480px; line-height:1.6;}
-  .preventa-form{display:flex; gap:10px; max-width:440px; margin:0 auto; flex-wrap:wrap; justify-content:center;}
-  .preventa-form input{
-    flex:1; min-width:220px; padding:15px 20px; border-radius:100px; border:none; font-family:'Inter',sans-serif; font-size:14.5px;
-  }
-  .preventa-form input:focus{outline:2px solid var(--mauve);}
-  .preventa-form .btn{background:var(--mauve); color:var(--indigo-dark);}
-  .preventa-form .btn:hover{background:#fff;}
-  .preventa-count{margin-top:22px; font-size:13px; color:var(--mauve-light); opacity:.85;}
-  .preventa-icon{width:46px; height:54px; margin:0 auto 18px; background:#fff; border-radius:14px; padding:8px; box-sizing:border-box; background-image:var(--logo-mark); background-size:60%; background-repeat:no-repeat; background-position:center; box-shadow:0 8px 20px rgba(0,0,0,0.15);}
-
-  /* ---------- MODAL ---------- */
-  .modal-overlay{
+.faq-q .plus{font-size:22px; color:var(--mauve); transition:transform .3s ease; font-family:'Inter',sans-serif; font-weight:300;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0; overflow:hidden; transition:max-height .35s ease;}
+.faq-a p{padding:0 4px 22px; font-size:14.5px; color:var(--text-muted); line-height:1.65; max-width:640px;}
+.modal-overlay{
     position:fixed; inset:0; z-index:1000;
     background:rgba(43,36,56,0.55); backdrop-filter:blur(4px);
     display:flex; align-items:center; justify-content:center; padding:24px;
     opacity:0; visibility:hidden; transition:opacity .3s ease, visibility .3s ease;
   }
-  .modal-overlay.open{opacity:1; visibility:visible;}
-  .modal-card{
+.modal-overlay.open{opacity:1; visibility:visible;}
+.modal-card{
     background:var(--paper); border-radius:26px; padding:40px 44px;
     max-width:680px; width:100%; max-height:88vh; overflow-y:auto;
     position:relative; box-shadow:0 30px 70px rgba(43,36,56,0.35);
     transform:translateY(16px) scale(0.98); transition:transform .3s ease;
   }
-  .modal-overlay.open .modal-card{transform:translateY(0) scale(1);}
-  .modal-close{
+.modal-overlay.open .modal-card{transform:translateY(0) scale(1);}
+.modal-close{
     position:absolute; top:20px; right:20px; background:var(--blush); border:none;
     width:36px; height:36px; border-radius:50%; display:flex; align-items:center; justify-content:center;
     color:var(--indigo); cursor:pointer; transition:background .2s;
   }
-  .modal-close:hover{background:var(--mauve-light);}
-  @media (max-width:600px){
-    .modal-card{padding:30px 24px;}
-  }
-
-  /* ---------- FOOTER ---------- */
-  footer{background:var(--indigo-dark); color:var(--mauve-light); padding:64px 0 30px;}
-  .footer-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:40px; margin-bottom:50px;}
-  .footer-logo{font-family:'Quicksand',sans-serif; font-weight:700; font-size:22px; color:#fff;}
-  .footer-logo .tens{font-family:'Fraunces',serif; font-style:italic; font-weight:400; color:var(--mauve);}
-  .footer-grid p.tag{font-size:13.5px; color:var(--mauve-light); opacity:.7; margin-top:14px; max-width:260px; line-height:1.6;}
-  .footer-col h4{font-family:'Inter',sans-serif; font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:#fff; opacity:.6; margin-bottom:16px; font-weight:600;}
-  .footer-col a{display:block; font-size:14px; color:var(--mauve-light); opacity:.85; margin-bottom:12px; transition:opacity .2s;}
-  .footer-col a:hover{opacity:1;}
-  .footer-bottom{
-    border-top:1px solid rgba(255,255,255,0.1); padding-top:26px;
-    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px;
-    font-size:12.5px; color:var(--mauve-light); opacity:.6;
-  }
-  .social-row{display:flex; gap:14px;}
-  .social-row a{width:34px; height:34px; border-radius:50%; border:1px solid rgba(255,255,255,0.2); display:flex; align-items:center; justify-content:center;}
-
-  /* ---------- REVEAL ---------- */
-  .reveal{opacity:0; transform:translateY(24px); transition:opacity .7s ease, transform .7s ease;}
-  .reveal.in{opacity:1; transform:none;}
-
-  .grid-2-col{display:grid; grid-template-columns:1fr 1fr;}
-  .grid-3-col{display:grid; grid-template-columns:repeat(3,1fr);}
-
-  @media (max-width: 1024px){
-    .wrap{padding:0 24px;}
-    .hero h1{font-size:44px;}
-    .steps{grid-template-columns:repeat(2,1fr); gap:36px 20px;}
-    .steps::before{display:none;}
-    .grid-3-col{grid-template-columns:1fr 1fr;}
-  }
-  @media (max-width: 880px){
-    .navlinks{display:none;}
-    .nav-cta{display:none;}
-    .menu-toggle{display:flex;}
-    nav{padding:14px 20px;}
-    .logo img{height:22px;}
-    .cart-btn{margin-left:6px !important;}
-    .hero-grid{grid-template-columns:1fr;}
-    .hero-visual{height:320px; margin-top:20px;}
-    .hero h1{font-size:34px;}
-    .hero-ctas{flex-direction:column; align-items:stretch;}
-    .hero-ctas .btn{width:100%; justify-content:center; text-align:center;}
-    .steps{grid-template-columns:1fr; gap:40px;}
-    .steps::before{display:none;}
-    .product-grid{grid-template-columns:1fr;}
-    .price-row{flex-wrap:wrap; gap:12px;}
-    .price-row .add-btn{width:100%; padding:12px 18px; font-size:13.5px;}
-    .grid-2-col{grid-template-columns:1fr;}
-    .grid-3-col{grid-template-columns:1fr;}
-    .footer-grid{grid-template-columns:1fr 1fr;}
-    .community-banner{flex-direction:column; text-align:center; align-items:center;}
-    section{padding:56px 0;}
-    .preventa .btn{width:100%; justify-content:center;}
-    .preventa-form{flex-direction:column;}
-    .preventa-form .btn{width:100%;}
-    .cart-drawer{width:100%; max-width:100vw;}
-    .qty-control button{width:28px; height:28px; font-size:16px;}
-  }
-  @media (max-width: 480px){
-    .wrap{padding:0 18px;}
-    nav{padding:12px 16px;}
-    .logo img{height:20px;}
-    .hero{padding-top:48px;}
-    .hero h1{font-size:29px; line-height:1.18;}
-    .hero p.lead{font-size:15.5px;}
-    .eyebrow{font-size:11px; padding:6px 13px;}
-    .btn{padding:13px 20px; font-size:14px;}
-    .section-head h2{font-size:27px;}
-    .product-body{padding:20px;}
-    .device-card{width:min(260px, 78vw); padding:26px 22px;}
-    .hero-visual{height:290px;}
-    .cart-header{padding:18px 20px;}
-    .cart-items{padding:6px 20px;}
-    .cart-footer{padding:18px 20px 22px;}
-  }
-
-  /* ================= TEMA FEMENINO v2 ================= */
-  :root{
-    --rose:#B98FB0; --rose-deep:#5B3E96; --accent:#8F5A8E; --peach:#FBE4E2; --cream:#FFFDFB;
-    --blush:#FBF3F6; --paper:#FFFDFB; --mauve:#B98FB0; --mauve-light:#E8D6E2;
-    --sage:#5F8764; --sage-light:#E3F0E4; --text-muted:#6A5F7C;
-    --shadow:0 14px 36px rgba(59,53,116,0.10);
-  }
-  body{font-family:'Quicksand','Inter',sans-serif; font-weight:500; font-size:17px; line-height:1.6;}
-  h1,h2,h3{letter-spacing:-0.005em;}
-  .accent{color:var(--accent); font-style:italic;}
-  section{padding:88px 0;}
-
-  /* barra superior */
-  .topbar{background:linear-gradient(90deg,#3B3574,#6B4A9E); color:#fff; text-align:center; padding:10px 16px; font-size:13.5px; font-weight:700; letter-spacing:.02em;}
-
-  /* botones */
-  .btn{background:linear-gradient(135deg,#5B3E96,#3B3574); color:#fff; font-family:'Quicksand',sans-serif; font-weight:700; font-size:15.5px; padding:15px 30px; box-shadow:0 10px 22px rgba(59,53,116,0.28);}
-  .btn:hover{box-shadow:0 14px 28px rgba(59,53,116,0.38);}
-  .btn-outline{background:#fff; color:var(--indigo); border:2px solid var(--indigo); box-shadow:none;}
-  .btn-outline:hover{background:var(--indigo); color:#fff;}
-  .add-btn{background:linear-gradient(135deg,#5B3E96,#3B3574); font-family:'Quicksand',sans-serif; font-weight:700; padding:11px 20px; font-size:14px;}
-  .add-btn:hover{filter:brightness(1.06); background:linear-gradient(135deg,#5B3E96,#3B3574);}
-  :focus-visible{outline:3px solid var(--rose); outline-offset:3px;}
-
-  /* nav */
-  header{background:rgba(255,250,247,0.9);}
-  .navlinks a{font-weight:600;}
-
-  /* hero */
-  .hero{background:
-      radial-gradient(55% 55% at 88% 12%, #E6D5F0 0, transparent 70%),
-      radial-gradient(45% 50% at 4% 95%, #F8DCDC 0, transparent 70%),
-      radial-gradient(30% 30% at 55% 100%, #F3DDF5 0, transparent 70%),
-      var(--cream);}
-  .hero::before,.hero::after{content:""; position:absolute; border-radius:50%; pointer-events:none; opacity:.55;}
-  .hero::before{width:220px; height:220px; right:-60px; top:40%; background:radial-gradient(circle,#FFC2D8 0,transparent 70%);}
-  .hero::after{width:180px; height:180px; left:-50px; top:12%; background:radial-gradient(circle,#FFD9C2 0,transparent 70%);}
-  .hero .wrap{position:relative; z-index:2;}
-  .hero h1{font-size:54px; line-height:1.1;}
-  .hero p.lead{font-size:19px; color:var(--text-muted);}
-  .eyebrow{background:#EFE3F2; color:#6B3F8F; font-weight:700;}
-  .hero-chips{display:flex; flex-wrap:wrap; gap:8px; margin-top:22px;}
-  .hero-chips span{background:#fff; border:1.5px solid #E8D6E2; color:var(--indigo-dark); border-radius:100px; padding:7px 14px; font-size:13px; font-weight:700; box-shadow:0 4px 12px rgba(59,53,116,0.07);}
-  .pulse-ring{border-color:rgba(217,88,143,0.35);}
-  .device-card{border-radius:36px; background:#fff; border:2px solid #E8D6E2; box-shadow:0 24px 50px rgba(59,53,116,0.16);}
-  .device-card .badge{color:#6B3F8F; background:#EFE3F2;}
-  .hero-price{display:inline-flex; align-items:baseline; gap:10px; margin-top:14px; flex-wrap:wrap;}
-  .hero-price s{color:var(--text-muted); font-size:15px;}
-  .hero-price b{font-family:'Fraunces',serif; font-size:30px; color:var(--indigo);}
-  .hero-price em{font-style:normal; background:var(--sage); color:#fff; font-weight:700; font-size:12px; border-radius:100px; padding:4px 11px;}
-
-  /* secciones y tarjetas */
-  .section-head h2{font-size:38px; color:var(--indigo-dark);}
-  .section-head .eyebrow{background:none; color:#6B3F8F; padding:0; letter-spacing:.1em;}
-  .petal{display:block; margin:0 auto 14px; width:34px; height:34px;}
-  .step-num{border-color:#E8D6E2; color:var(--mauve); background:#fff; box-shadow:0 8px 20px rgba(59,53,116,0.10);}
-  .steps::before{background:repeating-linear-gradient(90deg,#E8D6E2 0 10px,transparent 10px 18px);}
-  .product-card{border-radius:30px; border:2px solid #EFE3F1; box-shadow:var(--shadow);}
-  .product-card:hover{box-shadow:0 22px 44px rgba(59,53,116,0.18);}
-  .shop{background:linear-gradient(180deg,var(--blush),#F6EEF8);}
-  .price{color:var(--indigo);}
-  .tag{border-radius:100px;}
-  .faq-q .plus{color:var(--rose);}
-  .faq-item{border-color:#E8D6E2;}
-  .faq-q{font-family:'Quicksand',sans-serif; font-weight:700;}
-
-  /* bandas oscuras: ciruela suave en vez de azul frío */
-  .trust{background:linear-gradient(90deg,#3B3574,#5B3E96);}
-  .preventa{background:linear-gradient(160deg,#3B3574,#5B3E96 60%,#8A5FB0) !important;}
-  .band-plum{background:linear-gradient(160deg,#2F2A63,#4F3C92) !important;}
-
-  /* soft cards */
-  .soft{background:#fff; border:2px solid #EFE3F1; border-radius:28px; padding:32px 28px; box-shadow:var(--shadow);}
-  .soft h3{font-size:18px; margin:14px 0 10px;}
-  .soft p{font-size:14.5px; color:var(--text-muted); line-height:1.65; margin:0;}
-  .soft .emo{font-size:30px; line-height:1;}
-  .note{font-size:13px; color:var(--text-muted); text-align:center; max-width:560px; margin:22px auto 0;}
-
-  /* seguridad */
-  .safe{background:linear-gradient(180deg,#FBF3F6,#F1E8F6);}
-  .safe-list{list-style:none; padding:0; margin:0; display:grid; gap:12px;}
-  .safe-list li{display:flex; gap:12px; align-items:flex-start; font-size:15px; color:var(--indigo-dark); line-height:1.5;}
-  .safe-list li::before{content:"♡"; color:var(--rose); font-weight:700; flex:none; margin-top:1px;}
-
-  /* comunidad */
-  .tribe{background:linear-gradient(160deg,#EAD9F0,#FBE4E2); border-radius:36px; padding:46px 36px; text-align:center; max-width:820px; margin:0 auto; border:2px solid #fff; box-shadow:var(--shadow);}
-  .tribe h2{font-size:34px; margin-bottom:14px;}
-  .tribe p{max-width:560px; margin:0 auto 24px; color:var(--text-muted); font-size:16.5px; line-height:1.7;}
-
-  /* WhatsApp flotante */
-  .wa-float{position:fixed; right:max(16px,env(safe-area-inset-right,0px)); bottom:max(16px,env(safe-area-inset-bottom,0px)); z-index:90; display:flex; align-items:center; gap:8px; background:#1F9E54; color:#fff; border-radius:100px; padding:13px 18px; font-weight:700; font-size:14.5px; box-shadow:0 12px 26px rgba(31,158,84,0.38);}
-  .wa-float:hover{filter:brightness(1.07);}
-  @media (max-width:480px){.wa-float span{display:none;} .wa-float{padding:14px;}}
-  @media (max-width:880px){.hero h1{font-size:36px;} .section-head h2{font-size:30px;} section{padding:60px 0;} .tribe{padding:34px 22px;}}
-  @media (prefers-reduced-motion:reduce){.pulse-ring{animation:none;} .reveal{transition:none;}}
-
-  .hero p.lead{margin:20px 0 18px;}
-  .footer-grid>*{min-width:0;}
-  @media (max-width:600px){.footer-grid{grid-template-columns:1fr !important;} html,body{overflow-x:hidden;}}
-  .feature-list{list-style:none; padding:0; margin:0 0 16px; display:grid; gap:8px;}
-  .feature-list li{position:relative; padding-left:24px; font-size:14px; color:var(--text-muted); line-height:1.5;}
-  .feature-list li::before{content:"♡"; position:absolute; left:0; color:var(--rose); font-weight:700;}
-  .product-grid{grid-template-columns:repeat(2,1fr); max-width:860px; margin:0 auto;}
-  @media (max-width:880px){.product-grid{grid-template-columns:1fr;}}
-
-  /* ===== v3: videos, test, aprende, pedido ===== */
-  .vgrid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; max-width:1000px; margin:0 auto;}
-  .vcard{text-align:center;}
-  .vcard video,.vshow video{width:100%; border-radius:26px; box-shadow:var(--shadow); display:block; background:#000; aspect-ratio:9/16; object-fit:cover;}
-  .vcard p{font-size:13.5px; color:var(--text-muted); margin:12px 0 0; line-height:1.5;}
-  .vcard b{display:block; color:var(--indigo-dark); font-size:14.5px;}
-  .vshow{max-width:340px; margin:0 auto;}
-  .quiz{max-width:720px; margin:0 auto;}
-  .quiz fieldset{border:0; padding:0; margin:0 0 26px;}
-  .quiz legend{font-family:'Fraunces',serif; font-size:19px; margin-bottom:12px; padding:0; color:var(--indigo-dark);}
-  .opts{display:flex; flex-wrap:wrap; gap:8px;}
-  .opts input{position:absolute; opacity:0; pointer-events:none;}
-  .opts label{display:inline-flex; align-items:center; background:#fff; border:2px solid var(--mauve-light); border-radius:100px; padding:10px 18px; font-weight:600; font-size:15px; cursor:pointer; transition:all .15s; min-height:44px;}
-  .opts input:checked+label{background:var(--indigo); border-color:var(--indigo); color:#fff;}
-  .opts input:focus-visible+label{outline:3px solid var(--violet); outline-offset:2px;}
-  .opts.num label{min-width:46px; justify-content:center; padding:10px 0;}
-  .qres{display:none; margin-top:8px;}
-  .qres.show{display:block;}
-  .qres .soft{text-align:left;}
-  .qres.warn .soft{background:#FFF1EC; border-color:#F5D3C8;}
-  .learn-card{display:block; text-decoration:none; color:inherit;}
-  .learn-card:hover{transform:translateY(-4px);}
-  .learn-card{transition:transform .2s;}
-  .track{max-width:560px; margin:0 auto;}
-  .track input{width:100%; padding:13px 16px; border:2px solid var(--mauve-light); border-radius:16px; font:inherit; background:#fff; margin-bottom:10px;}
-  @media (max-width:880px){.vgrid{grid-template-columns:1fr; max-width:340px;}}
+.modal-close:hover{background:var(--mauve-light);}
+.modal-card{padding:30px 24px;}
+.cart-btn{margin-left:6px !important;}
+.cart-drawer{width:100%; max-width:100vw;}
+.cart-header{padding:18px 20px;}
+.cart-items{padding:6px 20px;}
+.cart-footer{padding:18px 20px 22px;}
+.faq-q .plus{color:var(--rose);}
+.faq-item{border-color:#E8D6E2;}
+.faq-q{font-family:'Quicksand',sans-serif; font-weight:700;}
+.cart-pay-btn{font-family:inherit;}
+.faq-list{max-width:760px; margin:0 auto;}
+.section-head{text-align:center; margin-bottom:30px;}
+.section-head h2{font-size:30px;}
+.section-head .eyebrow{background:var(--lav); color:#6B3F8F; font-weight:700; border-radius:100px; padding:6px 14px; font-size:12px;}
+.modal-card h2{font-family:'Fraunces',serif;}
 </style>
 </head>
 <body>
 
-<div class="topbar">¡Flora ya está disponible! Pídela hoy y recíbela en 15 días 🌸</div>
+<div class="topbar">🎁 Promo hasta el 31 de diciembre · <span>🚚 Envíos a toda Colombia</span><span class="x"> · 💗 Devolución en 60 días</span></div>
 
 <header id="header">
   <nav>
-    <a href="#" class="logo"><img class="js-wordmark" alt="FloraTens"></a>
-    <div class="navlinks" id="navlinks">
+    <a href="#" class="logo"><img src="assets/wordmark-full.png" alt="FloraTens"></a>
+    <div class="navlinks">
+      <a href="#beneficios">Beneficios</a>
       <a href="#como-funciona">Cómo funciona</a>
-      <a href="#producto">Producto</a>
-      <a href="#sobre-nosotras">Quiénes somos</a>
+      <a href="#testimonios">Testimonios</a>
       <a href="#faq">Preguntas</a>
-      <a href="#comunidad">Comunidad</a>
       <a href="aprende/">Aprende</a>
     </div>
-    <a href="#producto" class="btn nav-cta">Quiero mi Flora</a>
-    <button class="cart-btn" onclick="openCart()" aria-label="Ver carrito" style="margin-left:14px;">
+    <a href="#comprar" class="btn btn-pink hdr-cta">Comprar</a>
+    <button class="cart-btn" onclick="openCart()" aria-label="Ver carrito">
       <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#3B3574" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>
       <span class="cart-badge" id="cart-badge">0</span>
-    </button>
-    <button class="menu-toggle" onclick="document.getElementById('navlinks').classList.toggle('mobile-open')" aria-label="Menú">
-      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#3B3574" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
     </button>
   </nav>
 </header>
 
-<!-- HERO -->
-<section class="hero" style="padding-top:64px;">
-  <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow">🌸 Para tus días de cólico</span>
-      <h1>Un abrazo de <span class="accent">calor y calma</span> para tus días difíciles.</h1>
-      <p class="lead">Flora une calor suave y masaje de baja intensidad con una guía personal que te acompaña paso a paso. Hecha pensando en las mujeres de Colombia.</p>
-      <div class="hero-price"><s>$380.000</s><b>$250.000 COP</b><em>Promo de lanzamiento</em></div>
-      <div class="hero-ctas" style="margin-top:22px;">
-        <a href="#producto" class="btn">Quiero mi Flora</a>
-        <a href="#como-funciona" class="btn btn-outline">Cómo funciona</a>
+<!-- ============ PRODUCTO ============ -->
+<section class="pdp" id="comprar">
+  <div class="wrap">
+    <div class="crumbs">Inicio › Flora</div>
+    <div class="pdp-grid">
+
+      <!-- Galería -->
+      <div class="gal">
+        <div class="gal-main" id="galMain">
+          <span class="gal-badge">−34% hasta el 31 dic</span>
+          <button class="gal-arrow l" aria-label="Anterior" onclick="galGo(-1)">‹</button>
+          <button class="gal-arrow r" aria-label="Siguiente" onclick="galGo(1)">›</button>
+          <div class="slide on"><img class="dev" src="assets/device-photo.png" alt="Dispositivo Flora" width="913" height="399"></div>
+          <div class="slide"><img class="cover" src="assets/editorial-photo.jpg" alt="Flora puesta en el abdomen" loading="lazy"></div>
+          <div class="slide"><img class="dev" src="assets/electrode-photo.png" alt="Electrodos originales Flora" loading="lazy"></div>
+          <div class="slide"><video id="galVid" src="assets/como-se-usa.mp4" poster="assets/como-se-usa-poster.jpg" controls playsinline preload="none"></video></div>
+        </div>
+        <div class="thumbs" id="thumbs">
+          <button class="thumb on" onclick="galSet(0)" aria-label="Foto 1"><img class="dev" src="assets/device-photo.png" alt=""></button>
+          <button class="thumb" onclick="galSet(1)" aria-label="Foto 2"><img src="assets/editorial-photo.jpg" alt="" loading="lazy"></button>
+          <button class="thumb" onclick="galSet(2)" aria-label="Foto 3"><img class="dev" src="assets/electrode-photo.png" alt="" loading="lazy"></button>
+          <button class="thumb" onclick="galSet(3)" aria-label="Video"><img src="assets/como-se-usa-poster.jpg" alt="" loading="lazy"><span class="play">▶</span></button>
+        </div>
       </div>
-      <div class="hero-chips"><span>✨ Ya disponible</span><span>🚚 Envíos a toda Colombia</span><span>💳 Cuotas sin interés</span><span>💗 Garantía de 60 días</span><span>✅ Marcado CE</span></div>
-    </div>
-    <div class="hero-visual">
-      <div class="pulse-ring"></div>
-      <div class="pulse-ring d2"></div>
-      <div class="pulse-ring d3"></div>
-      <div class="device-card">
-        <div class="authenticity-badge"><div class="mk" role="img" aria-label="Flora"></div><span>Original</span></div>
-        <img class="js-product-photo hero-product-photo" alt="Dispositivo Flora">
-        <h3 style="font-size:18px;">Flora</h3>
-        <p style="font-size:13px; color:var(--text-muted); margin-top:4px;">Calor y masaje suave para tus días de cólico</p>
-        <span class="badge">Modos 30 / 60 min</span>
+
+      <!-- Compra -->
+      <div class="buy">
+        <span class="tagline">🌸 Para tus días de cólico</span>
+        <h1>Flora: calor suave y masaje para tus días de <em>cólico</em></h1>
+        <p class="sub">Acompáñate en esos días con calor, masaje de baja intensidad y una guía personal paso a paso. Hecha pensando en las mujeres de Colombia.</p>
+
+        <a href="#testimonios" class="proof" aria-label="Ver testimonios en video">
+          <span class="av"><img src="assets/testimonial-poster.jpg" alt=""><img src="assets/testimonio-2-poster.jpg" alt=""><img src="assets/testimonio-3-poster.jpg" alt=""></span>
+          <span class="tx"><b>Mujeres reales ya usan Flora</b><span>Mira sus videos ▶</span></span>
+        </a>
+
+        <ul class="bullets">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9588F" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Calor de hasta 43 °C y 3 modos, 30 niveles de intensidad</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9588F" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Portátil y sin cables: úsala en casa, en el trabajo o de paseo</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9588F" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Guía personal incluida: te dice el modo y la intensidad para empezar</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9588F" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>4 pares de electrodos originales: uno para cada trimestre</li>
+        </ul>
+
+        <div class="price-box" id="priceBox">
+          <span class="now" id="priceNow">$250.000</span>
+          <span class="was" id="priceWas">$380.000</span>
+          <span class="off" id="priceOff">Ahorras $130.000</span>
+        </div>
+        <p class="cuotas">Paga con tarjeta o PSE · Pago seguro con Bold</p>
+        <span class="stock" id="stock-badge-kit-flora-anual">Promo de lanzamiento</span>
+
+        <div class="promo" id="promo"><span><b>🎁 Promo hasta el 31 de diciembre</b><br>Después vuelve a su precio normal</span>
+          <div class="cd" id="cd"><div><strong id="cdD">0</strong><small>días</small></div><div><strong id="cdH">00</strong><small>hrs</small></div><div><strong id="cdM">00</strong><small>min</small></div></div></div>
+        <div class="offers" role="radiogroup" aria-label="Elige tu oferta">
+          <label class="offer">
+            <input type="radio" name="offer" value="uno" checked>
+            <span class="dot"></span>
+            <span class="t"><b>1 Flora — Kit anual</b><span>Dispositivo + 4 pares de electrodos + guía personal</span></span>
+            <span class="p">$250.000<s>$380.000</s></span>
+          </label>
+          <label class="offer">
+            <input type="radio" name="offer" value="combo">
+            <span class="ribbon">Combo amigas 🎁</span>
+            <span class="dot"></span>
+            <span class="t"><b>2 Flora — para ti y una amiga</b><span>Ahorran $40.000 · lo armamos por WhatsApp</span></span>
+            <span class="p">$460.000<s>$500.000</s></span>
+          </label>
+        </div>
+
+        <div class="cta-stack">
+          <button class="btn btn-pink btn-block cta-main" id="add-btn-kit-flora-anual" onclick="buyNow()">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+            <span id="ctaTxt">Comprar ahora — $250.000</span>
+          </button>
+          <a class="btn btn-line btn-block" target="_blank" rel="noopener" href="https://wa.me/573180556641?text=Hola%2C%20quiero%20comprar%20mi%20Flora%20%F0%9F%8C%B8">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#1F9E54"><path d="M17.6 6.3A8.9 8.9 0 0 0 3.2 16.8L2 22l5.3-1.4A8.9 8.9 0 0 0 12 21.9a8.9 8.9 0 0 0 5.6-15.6ZM12 20a7.1 7.1 0 0 1-3.6-1l-.3-.2-3.1.8.8-3-.2-.3A7.1 7.1 0 1 1 12 20Z"/></svg>
+            Prefiero comprar por WhatsApp
+          </a>
+        </div>
+
+        <div class="deliv">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#3B3574" stroke-width="1.8"><rect x="1" y="7" width="15" height="10" rx="1.5"/><path d="M16 10h4l3 3v4h-7z"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></svg>
+          <div><b>Recíbela en ~15 días</b> en toda Colombia.<br><span style="color:var(--text-muted)">El costo del envío lo pagas tú y se confirma antes de pagar.</span></div>
+        </div>
+
+        <div class="mini-trust">
+          <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9588F" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M9 12l2 2 4-4"/></svg>Devolución 60 días</div>
+          <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9588F" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>Pago seguro Bold</div>
+          <div><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9588F" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>Marcado CE</div>
+        </div>
+        <p class="disclaimer">Flora es un dispositivo de bienestar y masaje. No diagnostica, no trata enfermedades y no reemplaza la atención médica. Los resultados pueden variar de una mujer a otra.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section style="background:var(--blush);">
+<div class="strip">
   <div class="wrap">
-    <div class="section-head reveal">
-<svg class="petal" viewBox="0 0 40 40" aria-hidden="true"><g fill="#D6BBD3"><ellipse cx="20" cy="9" rx="6" ry="9"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(72 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(144 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(216 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(288 20 20)"/></g><circle cx="20" cy="20" r="5" fill="#F0C4C4"/></svg>
-      <span class="eyebrow">Todo en uno</span>
-      <h2>Tu Flora y tu guía personal, juntas</h2>
-      <p>No te dejamos sola con un aparato: te acompañamos desde la primera sesión.</p>
-    </div>
-    <div class="reveal" style="display:flex; align-items:center; justify-content:center; gap:22px; flex-wrap:wrap; max-width:640px; margin:0 auto 40px;">
-      <div class="soft" style="text-align:center; width:210px; padding:26px 22px;">
-        <img src="assets/device-photo.png" alt="Dispositivo Flora" style="width:100%; height:64px; object-fit:contain; margin-bottom:12px;">
-        <h3 style="margin:0 0 4px;">Tu Flora</h3>
-        <p style="font-size:12.5px;">Calor + masaje suave</p>
-      </div>
-      <span style="font-family:'Fraunces',serif; font-size:32px; color:var(--rose); font-weight:500;">+</span>
-      <div class="soft" style="text-align:center; width:210px; padding:26px 22px;">
-        <img src="assets/app-icon.png" alt="Guía personal Flora" style="width:64px; height:64px; border-radius:18px; object-fit:cover; margin:0 auto 12px; display:block;">
-        <h3 style="margin:0 0 4px;">Tu guía personal</h3>
-        <p style="font-size:12.5px;">Te enseña y aprende de ti</p>
-      </div>
-    </div>
-    <div class="reveal grid-3-col" style="gap:20px; max-width:900px; margin:0 auto 36px;">
-      <div class="soft" style="padding:26px 22px;"><span class="emo">🎯</span><h3>Tu plan según tu dolor</h3><p>Dime cuánto te duele de 1 a 10 y te digo el modo y la intensidad para empezar.</p></div>
-      <div class="soft" style="padding:26px 22px;"><span class="emo">🌙</span><h3>Tu ciclo, explicado</h3><p>Un calendario que te cuenta en qué fase estás y por qué te sientes así. Lo puedes compartir con tu ginecóloga.</p></div>
-      <div class="soft" style="padding:26px 22px;"><span class="emo">🎮</span><h3>Practica sin miedo</h3><p>Un simulador de tu Flora para aprender los botones antes de ponértela.</p></div>
-    </div>
-    <div class="reveal soft" style="max-width:700px; margin:0 auto; padding:40px 44px;">
-      <p style="font-family:'Fraunces',serif; font-style:italic; font-size:18px; line-height:1.75; color:var(--indigo-dark);">Con tu Flora recibes un código de acceso a tu guía personal. Ahí aprendes a usarla paso a paso, practicas con un simulador, te preguntamos cómo vas durante la sesión y guardamos la configuración que mejor te funciona.</p>
-      <p style="font-family:'Fraunces',serif; font-weight:500; font-size:22px; color:var(--rose); margin:22px 0 0; text-align:right;">Para seguir con tu día, a tu ritmo.</p>
-    </div>
-  </div>
-</section>
-
-<!-- TRUST BAR -->
-<div class="trust">
-  <div class="wrap">
-    <div class="trust-item" style="cursor:pointer;" onclick="openModal('modal-garantia', event)">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
-      💗 Garantía de satisfacción 60 días
-    </div>
-    <div class="trust-item">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="7" width="15" height="10" rx="1.5"/><path d="M16 10h4l3 3v4h-7z"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></svg>
-      Envíos a toda Colombia · Pronto al extranjero
-    </div>
-    <div class="trust-item">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
-      Paga en cuotas sin interés
-    </div>
-    <div class="trust-item">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></svg>
-      Dispositivo con marcado CE
-    </div>
+    <div>✨ Ya disponible</div>
+    <div>🚚 Envíos a toda Colombia</div>
+    <div>🔒 Pago seguro con Bold</div>
+    <div>💗 Devolución en 60 días</div>
   </div>
 </div>
 
-<!-- COMO FUNCIONA -->
-<section id="como-funciona">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Cómo funciona</span>
-      <h2>Cuatro pasos para tu momento de calma</h2>
-      <p>Sin cables y sin instrucciones eternas. Flora está pensada para caber en tu rutina, no para cambiarla.</p>
+<!-- ============ EMPATÍA ============ -->
+<section class="story" id="historia">
+  <div class="wrap story-grid">
+    <div class="story-img reveal"><img src="assets/editorial-photo.jpg" alt="Mujer usando Flora" loading="lazy"></div>
+    <div class="reveal">
+      <span class="eyebrow">Hecha para nosotras</span>
+      <h2>Tu cuerpo no tiene que pausar tu vida cada mes</h2>
+      <p>Durante 17 años, nuestra fundadora cancelaba planes y dejaba de disfrutar a su familia y amigas porque creía que el cólico era “normal”. Así nació Flora.</p>
+      <ul class="pains">
+        <li>Cancelas planes cuando llega tu periodo.</li>
+        <li>Sientes que tu día depende de cuánto te duele.</li>
+        <li>Quieres un apoyo de bienestar que puedas llevar contigo.</li>
+      </ul>
+      <a href="#comprar" class="btn btn-pink">Quiero mi Flora</a>
     </div>
-    <div class="steps">
-      <div class="step reveal">
-        <div class="step-num">1</div>
-        <h3>Entra a tu guía</h3>
-        <p>Con tu código, cuéntanos cuánto te duele hoy. Te armamos un plan para ti.</p>
-      </div>
-      <div class="step reveal">
-        <div class="step-num">2</div>
-        <h3>Colócala donde te duela</h3>
-        <p>Abre el parche de gel, retira el protector y ponlo en la zona que te molesta, como el abdomen o la espalda baja.</p>
-      </div>
-      <div class="step reveal">
-        <div class="step-num">3</div>
-        <h3>Sigue tu plan</h3>
-        <p>Te decimos el modo y la intensidad. Cada 2 minutos te preguntamos cómo vas y ajustamos contigo.</p>
-      </div>
-      <div class="step reveal">
-        <div class="step-num">4</div>
-        <h3>Respira</h3>
-        <p>Un momento de calma para ti, acompañada de principio a fin.</p>
-      </div>
-    </div>
+  </div>
+</section>
 
-    <div class="reveal" style="margin-top:56px; display:grid; grid-template-columns:0.9fr 1.1fr; gap:32px; align-items:center;">
-      <div style="background:var(--blush); border-radius:22px; overflow:hidden; min-height:280px; display:flex; align-items:center; justify-content:center;">
-        <img src="assets/editorial-photo.jpg" alt="Flora puesto en el abdomen" style="width:100%; height:100%; object-fit:cover; object-position:center 30%; display:block;">
+<!-- ============ BENEFICIOS ============ -->
+<section id="beneficios">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Por qué Flora</span>
+      <h2>Calor, masaje y una guía que te acompaña</h2>
+      <p>Todo en uno, pensado para que lo uses sin complicarte.</p>
+    </div>
+    <div class="ben-grid">
+      <div class="ben reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6B3F8F" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></div><h3>Calor y masaje suave</h3><p>Calor de hasta 43 °C con masaje de baja intensidad. Tú eliges el modo y subes la intensidad poco a poco hasta que se sienta cómodo.</p></div>
+      <div class="ben reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6B3F8F" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><h3>Tu plan según tu dolor</h3><p>Dime cuánto te duele de 1 a 10 y tu guía te sugiere el modo y la intensidad para empezar. Cada 2 minutos te pregunta cómo vas.</p></div>
+      <div class="ben reveal"><div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#6B3F8F" stroke-width="2"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>Portátil y sin cables</h3><p>Batería recargable y pad sin cables: te la pones y sigues con tu día, sentada, en casa o fuera de ella.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CÓMO FUNCIONA ============ -->
+<section class="how" id="como-funciona">
+  <div class="wrap how-grid">
+    <div class="how-vid reveal">
+      <video src="assets/como-se-usa.mp4" poster="assets/como-se-usa-poster.jpg" controls playsinline preload="none"></video>
+    </div>
+    <div>
+      <div class="sec-head reveal" style="text-align:left; margin:0 0 24px;">
+        <span class="eyebrow">Cómo funciona</span>
+        <h2>Tan simple como 1, 2, 3</h2>
+        <p>En poco más de un minuto, la fundadora te explica cómo usar tu Flora.</p>
       </div>
-      <div class="band-plum" style="border-radius:28px; padding:38px;">
-        <span class="eyebrow" style="background:none; color:#E8D6E2; padding:0;">Hecha para nosotras</span>
-        <p style="font-family:'Fraunces',serif; font-style:italic; font-size:18px; line-height:1.65; color:#fff; margin-top:14px;">Flora nació de una historia real: la de una mujer que pasó años creyendo que pausar su vida cada mes era "normal". Por eso no solo te vendemos un dispositivo: te acompañamos con una guía en tu idioma y una comunidad de mujeres que se cuidan entre sí.</p>
+      <div class="steps">
+        <div class="step reveal"><div class="n">1</div><div><h3>Entra a tu guía</h3><p>Con tu código personal, cuéntanos cuánto te duele hoy y te armamos un plan.</p></div></div>
+        <div class="step reveal"><div class="n">2</div><div><h3>Colócala donde te molesta</h3><p>Pega el parche de gel y ubica el pad en el abdomen o la espalda baja.</p></div></div>
+        <div class="step reveal"><div class="n">3</div><div><h3>Sigue tu plan y respira</h3><p>Te decimos el modo y la intensidad, y ajustamos contigo cada 2 minutos.</p></div></div>
+      </div>
+      <div style="margin-top:22px"><a href="#comprar" class="btn btn-pink">Quiero mi Flora</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUÉ INCLUYE ============ -->
+<section id="incluye">
+  <div class="wrap">
+    <div class="incl-grid reveal">
+      <div class="incl-img">
+        <img src="assets/device-photo.png" alt="Dispositivo Flora" loading="lazy">
+        <img src="assets/electrode-photo.png" alt="Electrodos originales Flora" loading="lazy">
+      </div>
+      <div>
+        <span class="eyebrow">Qué incluye</span>
+        <h2 style="font-size:30px; margin:8px 0 0;">Kit Flora anual</h2>
+        <ul class="incl-list">
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9588F" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Dispositivo Flora con batería recargable</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9588F" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>4 pares de electrodos originales (uno por trimestre)</li>
+          <li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D9588F" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>Código de acceso a tu guía personal Flora</li>
+        </ul>
+        <div class="specs">
+          <div>🔥 Calor hasta 43 °C</div><div>🎛️ 3 modos de uso</div>
+          <div>📶 30 niveles de intensidad</div><div>🔋 Batería recargable</div>
+        </div>
+        <a href="#comprar" class="btn btn-pink btn-block">Comprar — $250.000</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- MIRALA EN ACCION -->
-<section id="en-accion" style="background:var(--blush);">
+<!-- ============ COMPARATIVA ============ -->
+<section style="background:var(--blush)">
   <div class="wrap">
-    <div class="section-head reveal">
-      <svg class="petal" viewBox="0 0 40 40" aria-hidden="true"><g fill="#D6BBD3"><ellipse cx="20" cy="9" rx="6" ry="9"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(72 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(144 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(216 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(288 20 20)"/></g><circle cx="20" cy="20" r="5" fill="#F0C4C4"/></svg>
-      <span class="eyebrow">Míralo en acción</span>
-      <h2>Así se usa tu Flora</h2>
-      <p>En poco más de un minuto, la fundadora de Flora te explica cómo funciona.</p>
-    </div>
-    <div class="vshow reveal">
-      <video controls playsinline preload="none" poster="assets/como-se-usa-poster.jpg" aria-label="Video: Adriana Quijano, fundadora de FloraTens, explica cómo funciona Flora">
-        <source src="assets/como-se-usa.mp4" type="video/mp4">
-      </video>
-      <p style="text-align:center; margin:16px 0 0; font-size:14px; color:var(--text-muted); line-height:1.5;"><b style="display:block; color:var(--indigo-dark); font-size:15px;">Adriana Quijano · Fundadora</b>Ingeniera biomédica y electrónica. Te explica cómo funciona tu Flora.</p>
-      <div style="text-align:center; margin-top:20px;"><a href="#producto" class="btn">Quiero mi Flora</a></div>
-    </div>
-  </div>
-</section>
-
-<!-- TEST -->
-<section id="test">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <svg class="petal" viewBox="0 0 40 40" aria-hidden="true"><g fill="#D6BBD3"><ellipse cx="20" cy="9" rx="6" ry="9"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(72 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(144 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(216 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(288 20 20)"/></g><circle cx="20" cy="20" r="5" fill="#F0C4C4"/></svg>
-      <span class="eyebrow">Test rápido</span>
-      <h2>¿Qué tan fuerte es tu cólico?</h2>
-      <p>Responde cinco preguntas y te contamos cómo podría acompañarte Flora. No guardamos tus respuestas.</p>
-    </div>
-    <form class="quiz reveal" id="quiz" onsubmit="return false;">
-      <fieldset><legend>1. En tu peor día, ¿cuánto te duele de 1 a 10?</legend>
-        <div class="opts num" id="q1"></div></fieldset>
-      <fieldset><legend>2. ¿Cuánto te dura el dolor?</legend>
-        <div class="opts">
-          <input type="radio" name="q2" id="q2a" value="1"><label for="q2a">Unas horas</label>
-          <input type="radio" name="q2" id="q2b" value="2"><label for="q2b">1 o 2 días</label>
-          <input type="radio" name="q2" id="q2c" value="3"><label for="q2c">3 días o más</label>
-        </div></fieldset>
-      <fieldset><legend>3. ¿Te frena en tu día a día?</legend>
-        <div class="opts">
-          <input type="radio" name="q3" id="q3a" value="1"><label for="q3a">Casi nada</label>
-          <input type="radio" name="q3" id="q3b" value="2"><label for="q3b">A veces cancelo cosas</label>
-          <input type="radio" name="q3" id="q3c" value="3"><label for="q3c">Casi siempre</label>
-        </div></fieldset>
-      <fieldset><legend>4. ¿Te pasa alguna de estas cosas? <span style="font-size:14px; font-family:'Quicksand',sans-serif; color:var(--text-muted);">(marca las que apliquen)</span></legend>
-        <div class="opts">
-          <input type="checkbox" name="alarm" id="a1"><label for="a1">Dolor también fuera de la regla</label>
-          <input type="checkbox" name="alarm" id="a2"><label for="a2">El dolor aumenta cada mes</label>
-          <input type="checkbox" name="alarm" id="a3"><label for="a3">Sangrado muy abundante</label>
-          <input type="checkbox" name="alarm" id="a4"><label for="a4">Fiebre o flujo con mal olor</label>
-        </div></fieldset>
-      <fieldset><legend>5. ¿Aplica alguna de estas? <span style="font-size:14px; font-family:'Quicksand',sans-serif; color:var(--text-muted);">(marca las que apliquen)</span></legend>
-        <div class="opts">
-          <input type="checkbox" name="stop" id="s1"><label for="s1">Estoy embarazada o creo que podría estarlo</label>
-          <input type="checkbox" name="stop" id="s2"><label for="s2">Tengo marcapasos u otro dispositivo implantado</label>
-        </div></fieldset>
-      <div style="text-align:center;"><button type="button" class="btn" id="qgo">Ver mi resultado</button></div>
-      <div class="qres" id="qres" role="status" aria-live="polite"></div>
-    </form>
-  </div>
-</section>
-
-<!-- QUÉ ESPERAR -->
-<section id="que-esperar" style="background:var(--blush);">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Qué esperar</span>
-      <h2>Tu cuerpo también necesita tiempo para confiar</h2>
-      <p>Cada cuerpo es distinto. Flora aprende contigo y se va ajustando a ti con cada ciclo.</p>
-    </div>
-    <div class="reveal grid-3-col" style="gap:24px;">
-      <div class="soft"><span class="emo">🌷</span><h3>Primera sesión</h3><p>Un respiro en tu día. Sientes cómo la intensidad se ajusta a tu dolor, guiada paso a paso, sin adivinar si lo estás haciendo bien.</p></div>
-      <div class="soft"><span class="emo">🌸</span><h3>Primer ciclo</h3><p>Tu guía ya conoce lo que te funcionó antes y recuerda tu configuración, sin que tengas que repetirle nada.</p></div>
-      <div class="soft" style="background:linear-gradient(160deg,#EAD9F0,#FBE4E2);"><span class="emo">🌺</span><h3>Tres ciclos</h3><p>Conoces mejor las señales de tu cuerpo y llegas a tus días con más calma y más confianza.</p></div>
-    </div>
-    <p class="note">Flora es un apoyo de bienestar. Los resultados pueden variar de una mujer a otra y no reemplaza la atención médica.</p>
-  </div>
-</section>
-
-<!-- SEGURIDAD -->
-<section id="seguridad" class="safe">
-  <div class="wrap">
-    <div class="section-head reveal">
-<svg class="petal" viewBox="0 0 40 40" aria-hidden="true"><g fill="#D6BBD3"><ellipse cx="20" cy="9" rx="6" ry="9"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(72 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(144 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(216 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(288 20 20)"/></g><circle cx="20" cy="20" r="5" fill="#F0C4C4"/></svg>
-      <span class="eyebrow">Tu tranquilidad</span>
-      <h2>Úsala con confianza y cuidado</h2>
-      <p>Tu seguridad es lo primero. Estas son las cosas que debes tener en cuenta.</p>
-    </div>
-    <div class="reveal grid-2-col" style="gap:24px; max-width:900px; margin:0 auto;">
-      <div class="soft"><h3 style="margin-top:0;">No la uses si…</h3>
-        <ul class="safe-list">
-          <li>Tienes marcapasos u otro dispositivo electrónico implantado.</li>
-          <li>Estás embarazada o crees que podrías estarlo.</li>
-          <li>Vas a ponerla en el cuello, la cabeza, el pecho o sobre piel lastimada o irritada.</li>
-          <li>Vas a usarla mientras duermes, conduces o estás en el agua.</li>
-        </ul></div>
-      <div class="soft"><h3 style="margin-top:0;">Consulta a tu médica si…</h3>
-        <ul class="safe-list">
-          <li>Tu dolor es muy fuerte o distinto al de siempre.</li>
-          <li>Tus ciclos son menores de 21 días o mayores de 45, o desaparecen.</li>
-          <li>Tienes sangrado muy abundante o dolor en la relación sexual.</li>
-          <li>Tienes una condición de salud y no estás segura de si puedes usarla.</li>
-        </ul></div>
-    </div>
-    <p class="note">Flora es un dispositivo de bienestar y masaje. No diagnostica, no trata enfermedades y no reemplaza la consulta con un profesional de la salud. Si algo te incomoda, para y escríbenos.</p>
-  </div>
-</section>
-
-<!-- PRODUCTO -->
-<section id="producto" class="shop">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Producto</span>
-      <h2>Elige tu Flora</h2>
-      <p>Un dispositivo, hecho para acompañarte. Y todo lo que necesitas para que dure contigo.</p>
-    </div>
-    <div class="product-grid">
-      <div class="product-card reveal" id="kit-flora-anual">
-        <div class="product-media">
-          <span class="tag" style="background:var(--sage);">4 kits de electrodos</span>
-          <img class="js-product-photo product-photo" alt="Dispositivo Flora - Kit Flora anual">
-        </div>
-        <div class="product-body">
-          <h3>Kit Flora anual</h3>
-          <ul class="feature-list">
-              <li>Tres pares de electrodos originales.</li>
-              <li>Un par diseñado para cada trimestre del año.</li>
-              <li>Acceso a tu guía personal Flora, con código.</li>
-              <li>Suministro anual para una experiencia continua.</li>
-          </ul>
-          <div style="display:flex; align-items:center; gap:10px; margin-bottom:4px; flex-wrap:wrap;">
-            <span style="font-size:14px; color:var(--text-muted); text-decoration:line-through; white-space:nowrap;">$380.000 COP</span>
-            <span style="font-size:11.5px; font-weight:700; color:#fff; background:var(--sage); padding:3px 10px; border-radius:100px;">Promo · Ahorras $130.000</span>
-          </div>
-          <div class="price-row">
-            <span class="price">$250.000 <small>COP</small></span>
-            <button id="add-btn-kit-flora-anual" class="add-btn" onclick="addToCart('kit-flora-anual')">Agregar al carrito</button>
-          </div>
-          <a href="https://wa.me/573180556641?text=Hola%2C%20quiero%20comprar%20mi%20Flora%20%F0%9F%8C%B8" target="_blank" rel="noopener" style="display:inline-block; margin-top:10px; font-size:13px; font-weight:700; color:var(--indigo);">¿Prefieres comprar por WhatsApp? →</a>
-        </div>
-      </div>
-      <div class="product-card reveal" id="kit-electrodos-anual">
-        <div class="product-media" style="background:linear-gradient(160deg,var(--sage-light),var(--blush));">
-          <span class="tag" style="background:var(--indigo);">Desde el año 2</span>
-          <img class="js-electrode-photo electrode-photo" alt="Kit de electrodos anual">
-        </div>
-        <div class="product-body">
-          <h3>Kit de electrodos (anual)</h3>
-          <p>El repuesto que compras a partir del segundo año: 4 pares de electrodos originales Flora, uno para cada trimestre de uso regular.</p>
-          <div class="price-row">
-            <span class="price">$80.000 <small>COP</small></span>
-            <button class="add-btn" onclick="addToCart('kit-electrodos-anual')">Agregar al carrito</button>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="grid-2-col" style="gap:26px; margin-top:26px;">
-      <div class="reveal soft">
-        <h3 style="font-size:18px; color:var(--indigo-dark); margin:0 0 20px;">Lo que trae tu Flora</h3>
-        <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px 20px;">
-          <div style="display:flex; align-items:center; gap:10px;">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B98FB0" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>
-            <span style="font-size:13.5px; color:var(--text-muted);">Calor hasta 43°C</span>
-          </div>
-          <div style="display:flex; align-items:center; gap:10px;">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B98FB0" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>
-            <span style="font-size:13.5px; color:var(--text-muted);">3 modos de uso</span>
-          </div>
-          <div style="display:flex; align-items:center; gap:10px;">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B98FB0" stroke-width="2"><path d="M3 18v-2M8 18v-6M13 18v-4M18 18V8M21 18H3"/></svg>
-            <span style="font-size:13.5px; color:var(--text-muted);">30 niveles de intensidad</span>
-          </div>
-          <div style="display:flex; align-items:center; gap:10px;">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B98FB0" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
-            <span style="font-size:13.5px; color:var(--text-muted);">Sesiones de 30 o 60 min</span>
-          </div>
-          <div style="display:flex; align-items:center; gap:10px;">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B98FB0" stroke-width="2"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 10v4"/></svg>
-            <span style="font-size:13.5px; color:var(--text-muted);">Batería de litio recargable</span>
-          </div>
-          <div style="display:flex; align-items:center; gap:10px;">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B98FB0" stroke-width="2"><path d="M20 12a8 8 0 10-8 8"/><path d="M12 4v0"/></svg>
-            <span style="font-size:13.5px; color:var(--text-muted);">Diseño portátil</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="reveal band-plum" style="border-radius:28px; padding:32px; display:flex; align-items:center; gap:22px;">
-        <img src="assets/app-icon.png" alt="App Flora" style="width:76px; height:76px; border-radius:20px; object-fit:cover; box-shadow:0 10px 24px rgba(0,0,0,0.25); flex-shrink:0; display:block;">
-        <div>
-          <h3 style="font-size:17px; color:#fff; margin-bottom:8px;">Acompañada por tu guía Flora</h3>
-          <p style="font-size:13.5px; color:var(--mauve-light); line-height:1.6; margin:0;">Con tu Flora recibes una guía personal que te acompaña paso a paso: te explica cómo usar tu dispositivo, aprende contigo y te ayuda a conocer y cuidar mejor tu cuerpo, para que tengas un ritual de bienestar a tu medida.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- COMPARATIVA -->
-<section id="comparativa">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">La diferencia</span>
-      <h2>No todas las alternativas son iguales</h2>
-      <p>Esto es lo que cambia cuando tu apoyo está pensado para acompañarte, y no solo para venderte algo.</p>
-    </div>
-    <div class="reveal" style="overflow-x:auto;">
-      <table style="width:100%; border-collapse:collapse; min-width:560px; background:var(--paper); border-radius:18px; overflow:hidden; box-shadow:var(--shadow);">
-        <thead>
-          <tr class="band-plum">
-            <th style="text-align:left; padding:18px 20px; font-size:13px; color:var(--mauve-light); font-weight:600;">&nbsp;</th>
-            <th style="text-align:center; padding:18px 20px; font-size:14px; color:#fff; font-weight:700;">Flora</th>
-            <th style="text-align:center; padding:18px 20px; font-size:13px; color:var(--mauve-light); font-weight:600;">Pastillas</th>
-            <th style="text-align:center; padding:18px 20px; font-size:13px; color:var(--mauve-light); font-weight:600;">Dispositivos genéricos</th>
-          </tr>
-        </thead>
+    <div class="sec-head reveal"><span class="eyebrow">La diferencia</span><h2>No todas las alternativas son iguales</h2></div>
+    <div class="cmp reveal">
+      <table>
+        <thead><tr><th></th><th class="us">Flora</th><th>Pastillas</th><th>Genéricos</th></tr></thead>
         <tbody>
-          <tr style="border-bottom:1px solid var(--mauve-light);">
-            <td style="padding:16px 20px; font-size:13.5px; color:var(--indigo-dark); font-weight:600;">Apoyo sin medicamentos</td>
-            <td style="text-align:center; padding:16px 20px;">✅</td>
-            <td style="text-align:center; padding:16px 20px; color:var(--text-muted);">❌</td>
-            <td style="text-align:center; padding:16px 20px;">✅</td>
-          </tr>
-          <tr style="border-bottom:1px solid var(--mauve-light); background:var(--blush);">
-            <td style="padding:16px 20px; font-size:13.5px; color:var(--indigo-dark); font-weight:600;">Guía de uso paso a paso</td>
-            <td style="text-align:center; padding:16px 20px;">✅</td>
-            <td style="text-align:center; padding:16px 20px; color:var(--text-muted);">❌</td>
-            <td style="text-align:center; padding:16px 20px; color:var(--text-muted);">❌</td>
-          </tr>
-          <tr style="border-bottom:1px solid var(--mauve-light);">
-            <td style="padding:16px 20px; font-size:13.5px; color:var(--indigo-dark); font-weight:600;">Se ajusta a tu historial de dolor</td>
-            <td style="text-align:center; padding:16px 20px;">✅</td>
-            <td style="text-align:center; padding:16px 20px; color:var(--text-muted);">❌</td>
-            <td style="text-align:center; padding:16px 20px; color:var(--text-muted);">❌</td>
-          </tr>
-          <tr>
-            <td style="padding:16px 20px; font-size:13.5px; color:var(--indigo-dark); font-weight:600;">No es un medicamento</td>
-            <td style="text-align:center; padding:16px 20px;">✅</td>
-            <td style="text-align:center; padding:16px 20px; color:var(--text-muted);">❌</td>
-            <td style="text-align:center; padding:16px 20px;">✅</td>
-          </tr>
+          <tr><td>Apoyo sin medicamentos</td><td class="us yes">✓</td><td class="no">✕</td><td class="yes">✓</td></tr>
+          <tr><td>Guía de uso paso a paso</td><td class="us yes">✓</td><td class="no">✕</td><td class="no">✕</td></tr>
+          <tr><td>Se ajusta a tu historial</td><td class="us yes">✓</td><td class="no">✕</td><td class="no">✕</td></tr>
+          <tr><td>Soporte por WhatsApp</td><td class="us yes">✓</td><td class="no">✕</td><td class="no">✕</td></tr>
         </tbody>
       </table>
     </div>
   </div>
 </section>
 
-<!-- COMUNIDAD -->
-<section id="testimonios" style="background:var(--blush);">
+<!-- ============ TESTIMONIOS ============ -->
+<section id="testimonios">
   <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Voces que confían en Flora</span>
-      <h2>Contado por quien ya la usa</h2>
+    <div class="sec-head reveal"><span class="eyebrow">Voces que confían en Flora</span><h2>Contado por quien ya la usa</h2></div>
+    <div class="vgrid">
+      <div class="vcard reveal"><video controls playsinline preload="none" poster="assets/testimonial-poster.jpg" src="assets/testimonial-video.mp4"></video><p><b>Christel Chadid</b>Médica</p></div>
+      <div class="vcard reveal"><video controls playsinline preload="none" poster="assets/testimonio-2-poster.jpg" src="assets/testimonio-2.mp4"></video><p><b>Melvisa</b>Ingeniera biomédica</p></div>
+      <div class="vcard reveal"><video controls playsinline preload="none" poster="assets/testimonio-3-poster.jpg" src="assets/testimonio-3.mp4"></video><p><b>María Alejandra</b>Abogada</p></div>
     </div>
-    <div class="vgrid reveal">
-      <div class="vcard">
-        <video controls playsinline preload="none" poster="assets/testimonial-poster.jpg" aria-label="Testimonio de Christel Chadid"><source src="assets/testimonial-video.mp4" type="video/mp4"></video>
-        <p><b>Christel Chadid · Médica</b>Usa Flora para cuidar su bienestar y seguir su día sin limitarse.</p>
-      </div>
-      <div class="vcard">
-        <video controls playsinline preload="none" poster="assets/testimonio-2-poster.jpg" aria-label="Testimonio de Melvisa, ingeniera biomédica"><source src="assets/testimonio-2.mp4" type="video/mp4"></video>
-        <p><b>Melvisa · Ingeniera biomédica</b>Cuenta su experiencia con Flora.</p>
-      </div>
-      <div class="vcard">
-        <video controls playsinline preload="none" poster="assets/testimonio-3-poster.jpg" aria-label="Testimonio de María Alejandra, abogada"><source src="assets/testimonio-3.mp4" type="video/mp4"></video>
-        <p><b>María Alejandra · Abogada</b>Cuenta cómo vive sus días de cólico con Flora.</p>
-      </div>
-    </div>
-    <div style="text-align:center; margin-top:32px;">
-      <a class="btn btn-outline" href="https://www.instagram.com/flora_tens/" target="_blank" rel="noopener">Ver más testimonios en Instagram</a>
-      <p style="font-size:12.5px; color:var(--text-muted); margin:14px auto 0; max-width:520px;">Son experiencias personales. Los resultados pueden variar de una mujer a otra.</p>
+    <p class="note">Son experiencias personales. Los resultados pueden variar de una mujer a otra. <a href="https://www.instagram.com/flora_tens/" target="_blank" rel="noopener" style="color:#6B3F8F; font-weight:600;">Ver más en Instagram →</a></p>
+  </div>
+</section>
+
+<!-- ============ SEGURIDAD ============ -->
+<section class="safe">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="eyebrow">Tu tranquilidad</span><h2>Úsala con confianza y cuidado</h2><p>Tu seguridad es lo primero.</p></div>
+    <div class="safe-grid">
+      <div class="safe-card reveal"><h3>No la uses si…</h3><ul>
+        <li>Tienes marcapasos u otro dispositivo electrónico implantado.</li>
+        <li>Estás embarazada o crees que podrías estarlo.</li>
+        <li>Vas a ponerla en el cuello, la cabeza, el pecho o sobre piel lastimada.</li>
+        <li>Vas a usarla mientras duermes, conduces o estás en el agua.</li></ul></div>
+      <div class="safe-card reveal"><h3>Consulta a tu médica si…</h3><ul>
+        <li>Tu dolor es muy fuerte o distinto al de siempre.</li>
+        <li>Tus ciclos son menores de 21 días o mayores de 45, o desaparecen.</li>
+        <li>Tienes sangrado muy abundante o dolor en la relación sexual.</li>
+        <li>Tienes una condición de salud y dudas si puedes usarla.</li></ul></div>
     </div>
   </div>
 </section>
 
-<!-- COMUNIDAD FLORA -->
-<section id="comunidad">
-  <div class="wrap">
-    <div class="tribe reveal">
-<svg class="petal" viewBox="0 0 40 40" aria-hidden="true"><g fill="#D6BBD3"><ellipse cx="20" cy="9" rx="6" ry="9"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(72 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(144 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(216 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(288 20 20)"/></g><circle cx="20" cy="20" r="5" fill="#F0C4C4"/></svg>
-      <span class="eyebrow" style="background:none; color:#6B3F8F; padding:0;">Comunidad Flora</span>
-      <h2>Aquí nos cuidamos entre todas</h2>
-      <p>Hablar de cólicos no debería ser tabú. Súmate a las mujeres que comparten lo que les funciona, se escuchan sin juzgar y se acompañan en esos días. Tu experiencia ayuda a otra mujer.</p>
-      <a class="btn" href="https://wa.me/573180556641?text=Hola%2C%20quiero%20unirme%20a%20la%20comunidad%20Flora%20%F0%9F%8C%B8" target="_blank" rel="noopener">Quiero unirme 💗</a>
-    </div>
-
-    <div class="reveal soft" style="max-width:820px; margin:26px auto 0; text-align:center; padding:34px 28px;">
-      <span class="emo">🎁</span>
-      <h3 style="font-size:22px;">Combo amigas: 2 Flora por $460.000</h3>
-      <p style="max-width:520px; margin:10px auto 6px;">Compra tu Flora con una amiga y ahorren las dos: <b>2 dispositivos por $460.000 COP</b> en lugar de $500.000.</p>
-      <p style="max-width:520px; margin:0 auto 18px; font-size:13px; color:var(--text-muted);">Escríbenos por WhatsApp y armamos el pedido de las dos.</p>
-      <a class="btn" href="https://wa.me/573180556641?text=Hola%2C%20quiero%20el%20combo%20amigas%3A%202%20Flora%20por%20%24460.000%20%F0%9F%8C%B8" target="_blank" rel="noopener">Quiero el combo amigas</a>
-    </div>
+<!-- ============ GARANTÍA ============ -->
+<section class="guar">
+  <div class="wrap reveal">
+    <div class="badge60"><b>60</b><span>DÍAS</span></div>
+    <h2>Si no te funciona, la devuelves</h2>
+    <p>Si en 60 días no te funciona, puedes devolver el dispositivo en buen estado, con sus electrodos originales, y te regresamos el valor del producto. El costo del envío lo paga la clienta y no se reembolsa.</p>
+    <a href="#comprar" class="btn btn-pink">Quiero mi Flora</a>
+    <button class="guar-link" onclick="openModal('modal-garantia', event)">Ver condiciones de devolución</button>
   </div>
 </section>
 
-<!-- APRENDE -->
-<section id="aprende" style="background:var(--blush);">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <svg class="petal" viewBox="0 0 40 40" aria-hidden="true"><g fill="#D6BBD3"><ellipse cx="20" cy="9" rx="6" ry="9"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(72 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(144 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(216 20 20)"/><ellipse cx="20" cy="9" rx="6" ry="9" transform="rotate(288 20 20)"/></g><circle cx="20" cy="20" r="5" fill="#F0C4C4"/></svg>
-      <span class="eyebrow">Aprende con Flora</span>
-      <h2>Entiende tu cuerpo, con fuentes confiables</h2>
-      <p>Artículos sencillos sobre el cólico y tu ciclo, con sus fuentes para que los revises.</p>
-    </div>
-    <div class="reveal grid-3-col" style="gap:20px; max-width:960px; margin:0 auto;">
-      <a class="soft learn-card" href="aprende/#colico"><span class="emo">🌷</span><h3>¿Por qué duele el cólico?</h3><p>Qué pasa en tu cuerpo, qué suele ayudar y cuándo consultar.</p></a>
-      <a class="soft learn-card" href="aprende/#ciclo"><span class="emo">🌙</span><h3>Las fases de tu ciclo</h3><p>Qué ocurre cada semana y qué es común sentir.</p></a>
-      <a class="soft learn-card" href="aprende/#ciencia"><span class="emo">🔬</span><h3>Lo que dice la ciencia</h3><p>Una revisión Cochrane de 2024 sobre la estimulación eléctrica.</p></a>
-    </div>
-  </div>
-</section>
-
-<!-- PEDIDO -->
-<section id="pedido">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Tu pedido</span>
-      <h2>¿Dónde está mi pedido?</h2>
-      <p>Escribe tu número de pedido y tu nombre, y te respondemos por WhatsApp con el estado de tu envío.</p>
-    </div>
-    <form class="track reveal soft" onsubmit="return trackOrder(event)">
-      <label for="trk-n" style="font-weight:700; font-size:14px;">Número de pedido</label>
-      <input id="trk-n" type="text" inputmode="text" autocomplete="off" placeholder="Ej: FT-1234" required>
-      <label for="trk-name" style="font-weight:700; font-size:14px;">Tu nombre</label>
-      <input id="trk-name" type="text" autocomplete="name" placeholder="Nombre y apellido" required>
-      <button type="submit" class="btn" style="width:100%; justify-content:center;">Consultar por WhatsApp</button>
-    </form>
-  </div>
-</section>
-
-<section id="sobre-nosotras">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Sobre nosotras</span>
-      <h2>Quiénes somos</h2>
-    </div>
-
-    <div class="reveal" style="background:var(--blush); border-radius:22px; padding:44px; margin-bottom:32px; max-width:800px; margin-left:auto; margin-right:auto;">
-      <p style="font-family:'Fraunces',serif; font-style:italic; font-size:19px; line-height:1.75; color:var(--indigo-dark); margin:0;">"Durante 17 años sentí que mi cuerpo me pedía pausar la vida, una y otra vez cada mes. Cancelé planes, dejé de disfrutar momentos con mi familia y amigas, y aprendí a creer que eso era simplemente 'normal'. Todo cambió cuando encontré un dispositivo de bienestar en una feria internacional: por primera vez en casi dos décadas pude vivir un día completamente distinto. Ese momento me hizo entender que muchas mujeres podrían sentir esa misma libertad. Así nació Flora."</p>
-      <p style="font-size:13px; color:var(--text-muted); margin-top:18px; margin-bottom:0; font-weight:600;">— Fundadora de Flora</p>
-    </div>
-
-    <div class="grid-2-col" style="gap:26px;">
-      <div class="reveal band-plum" style="border-radius:28px; padding:38px;">
-        <h3 style="font-size:19px; color:#fff; margin-bottom:14px;">Visión</h3>
-        <p style="font-size:14.5px; color:var(--mauve-light); line-height:1.7; margin:0;">Ser el sistema de bienestar femenino de referencia, que acompaña y personaliza la salud de cada mujer, ayudándola a comprender su cuerpo para anticiparse al dolor en lugar de solo tratarlo.</p>
-      </div>
-      <div class="reveal soft" style="padding:38px;">
-        <h3 style="font-size:19px; color:var(--indigo-dark); margin-bottom:14px;">Misión</h3>
-        <p style="font-size:14.5px; color:var(--text-muted); line-height:1.7; margin:0;">En Flora combinamos tecnología, ciencia y personalización para acompañar el bienestar de la mujer sin medicamentos, devolviéndole la libertad de vivir cada etapa sin límites.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section class="band-plum" style="position:relative; overflow:hidden;">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow" style="color:var(--mauve);">Respaldado por la ciencia</span>
-      <h2 style="color:#fff;">No es magia, es tecnología con base científica</h2>
-      <p style="color:var(--mauve-light);">Los mecanismos detrás de Flora llevan décadas siendo estudiados por la ciencia.</p>
-    </div>
-
-    <div class="reveal grid-3-col" style="gap:24px;">
-      <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); border-radius:20px; padding:32px 28px;">
-        <div style="width:44px; height:44px; border-radius:12px; background:var(--mauve); display:flex; align-items:center; justify-content:center; margin-bottom:18px;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z"/></svg>
-        </div>
-        <h3 style="font-size:16px; color:#fff; margin-bottom:10px;">Estimulación nerviosa suave</h3>
-        <p style="font-size:13.5px; color:var(--mauve-light); line-height:1.65; margin:0 0 14px;">Activa las fibras nerviosas grandes de la piel, ayudando a modular las señales que percibe tu cuerpo — un mecanismo descrito por la Teoría de la Compuerta del Dolor.</p>
-        <p style="font-size:11px; color:rgba(232,214,226,0.6); font-style:italic; margin:0;">Melzack & Wall, "Pain Mechanisms: A New Theory", Science (1965)</p>
-      </div>
-
-      <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); border-radius:20px; padding:32px 28px;">
-        <div style="width:44px; height:44px; border-radius:12px; background:var(--mauve); display:flex; align-items:center; justify-content:center; margin-bottom:18px;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9h.01M15 9h.01"/></svg>
-        </div>
-        <h3 style="font-size:16px; color:#fff; margin-bottom:10px;">Liberación de endorfinas</h3>
-        <p style="font-size:13.5px; color:var(--mauve-light); line-height:1.65; margin:0 0 14px;">La estimulación eléctrica de baja frecuencia se asocia con la liberación de endorfinas, las sustancias naturales del cuerpo ligadas a la sensación de bienestar.</p>
-        <p style="font-size:11px; color:rgba(232,214,226,0.6); font-style:italic; margin:0;">DeSantana et al., Curr Pain Headache Rep (2008)</p>
-      </div>
-
-      <div style="background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.12); border-radius:20px; padding:32px 28px;">
-        <div style="width:44px; height:44px; border-radius:12px; background:var(--mauve); display:flex; align-items:center; justify-content:center; margin-bottom:18px;">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>
-        </div>
-        <h3 style="font-size:16px; color:#fff; margin-bottom:10px;">Calor terapéutico</h3>
-        <p style="font-size:13.5px; color:var(--mauve-light); line-height:1.65; margin:0 0 14px;">El calor superficial mejora la circulación sanguínea y favorece la relajación muscular — efectos documentados en múltiples estudios de fisiología.</p>
-        <p style="font-size:11px; color:rgba(232,214,226,0.6); font-style:italic; margin:0;">Journal of Applied Physiology; ScienceDirect, Heat Therapy Overview</p>
-      </div>
-    </div>
-  </div>
-</section>
-
+<!-- ============ FAQ ============ -->
 <section id="faq">
   <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Preguntas frecuentes</span>
-      <h2>Todo lo que quieres saber</h2>
-    </div>
+    <div class="section-head reveal"><span class="eyebrow">Preguntas frecuentes</span><h2>Todo lo que quieres saber</h2></div>
     <div class="faq-list reveal">
-      <div class="faq-item">
         <button class="faq-q">¿Qué es Flora? <span class="plus">+</span></button>
         <div class="faq-a"><p>Flora es un dispositivo de bienestar con calor suave y masaje de baja intensidad, pensado para acompañarte en tus días de cólico. Viene con una guía personal que te enseña a usarlo, te pregunta cómo vas y recuerda la configuración que mejor te funciona. Es un apoyo de bienestar y no reemplaza la atención médica.</p></div>
       </div>
@@ -1134,79 +689,43 @@
         <div class="faq-a"><p>Por ahora hacemos envíos a toda Colombia. Los tiempos y costos de envío se confirman al finalizar tu compra. Estamos trabajando para llevar Flora al extranjero próximamente — síguenos en Instagram para enterarte primero.</p></div>
       </div>
       <div class="faq-item">
-        <button class="faq-q">¿Cuál es la garantía? <span class="plus">+</span></button>
-        <div class="faq-a"><p>Si dentro de los primeros 60 días no estás conforme con tu experiencia, puedes devolver el dispositivo en buen estado, con sus electrodos originales, y te reembolsamos el valor pagado. <a href="#" onclick="openModal('modal-garantia', event)" style="color:var(--mauve); font-weight:600;">Ver todos los detalles →</a></p></div>
+        <button class="faq-q">¿Puedo devolverla si no me funciona? <span class="plus">+</span></button>
+        <div class="faq-a"><p>Si en 60 días no te funciona, puedes devolver el dispositivo en buen estado, con sus electrodos originales, y te regresamos el valor del producto. El costo del envío lo paga la clienta y no se reembolsa. <a href="#" onclick="openModal('modal-garantia', event)" style="color:var(--mauve); font-weight:600;">Ver todos los detalles →</a></p></div>
       </div>
+    </div>
     </div>
   </div>
 </section>
 
-<!-- PREVENTA -->
-<section id="preventa" class="preventa">
-  <div class="wrap">
-    <div class="preventa-icon" role="img" aria-label="Flora"></div>
-    <h2>Tu Flora ya está lista para ti</h2>
-    <p>Compra en línea de forma segura o escríbenos por WhatsApp y te acompañamos desde tu primera sesión. 🌸</p>
-    <a href="https://wa.me/573180556641?text=Hola%2C%20quiero%20comprar%20mi%20Flora%20%F0%9F%8C%B8" target="_blank" rel="noopener" class="btn" style="background:#fff; color:var(--indigo); display:inline-flex; align-items:center; gap:10px;">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.3A8.9 8.9 0 0 0 3.2 16.8L2 22l5.3-1.4A8.9 8.9 0 0 0 12 21.9a8.9 8.9 0 0 0 5.6-15.6ZM12 20a7.1 7.1 0 0 1-3.6-1l-.3-.2-3.1.8.8-3-.2-.3A7.1 7.1 0 1 1 12 20Z"/></svg>
-      Comprar por WhatsApp
-    </a>
-    <p class="preventa-count">Pago seguro con Bold · Envíos a toda Colombia · Garantía de 60 días</p>
-    <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top:18px;">
-      <span style="font-size:11.5px; font-weight:600; color:var(--mauve-light); border:1px solid rgba(232,214,226,0.35); padding:5px 14px; border-radius:100px;">PSE</span>
-      <span style="font-size:11.5px; font-weight:600; color:var(--mauve-light); border:1px solid rgba(232,214,226,0.35); padding:5px 14px; border-radius:100px;">Tarjetas de crédito/débito</span>
-      <span style="font-size:11.5px; font-weight:600; color:var(--mauve-light); border:1px solid rgba(232,214,226,0.35); padding:5px 14px; border-radius:100px;">Cuotas sin interés</span>
+<!-- ============ CIERRE ============ -->
+<section class="final">
+  <div class="wrap reveal">
+    <h2>Tu próximo mes puede sentirse distinto</h2>
+    <p>Calor, masaje y una guía que te acompaña. Envíos a toda Colombia y devolución en 60 días si no te funciona.</p>
+    <div class="acts">
+      <a href="#comprar" class="btn btn-pink">Comprar mi Flora — $250.000</a>
+      <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/573180556641?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20Flora%20%F0%9F%8C%B8">Escríbenos por WhatsApp</a>
     </div>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <div class="footer-logo">flõra<span class="tens">tens</span></div>
-        <p class="tag">Tu apoyo de bienestar para esos días del mes en que tu cuerpo pide ir más despacio.</p>
-        <div class="social-row" style="margin-top:20px;">
-          <a href="https://www.instagram.com/flora_tens/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E8D6E2" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
-          <a href="#" aria-label="TikTok"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E8D6E2" stroke-width="1.8"><path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/></svg></a>
-        </div>
-        <div style="margin-top:26px; max-width:300px;">
-          <p style="font-size:12.5px; color:var(--mauve-light); opacity:.85; margin-bottom:10px;">¿Aún no estás lista para comprar? Déjanos tu correo y te contamos las novedades de Flora.</p>
-          <form id="lead-form" onsubmit="submitLead(event)" style="display:flex; gap:8px;">
-            <input id="lead-email" type="email" required placeholder="tu@correo.com" style="flex:1; min-width:0; padding:10px 14px; border-radius:100px; border:1px solid rgba(255,255,255,0.2); background:rgba(255,255,255,0.06); color:#fff; font-size:13px;">
-            <button type="submit" style="background:var(--mauve); color:var(--indigo-dark); border:none; border-radius:100px; padding:10px 18px; font-size:13px; font-weight:700; cursor:pointer; white-space:nowrap;">Avisarme</button>
-          </form>
-          <p id="lead-msg" style="font-size:12px; color:var(--sage); margin-top:8px; display:none;">¡Listo! Te escribiremos pronto 🌸</p>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4>Tienda</h4>
-        <a href="#producto">Flora</a>
-        <a href="#kit-electrodos-anual">Kit de electrodos (anual)</a>
-        <a href="#kit-flora-anual">Kit Flora anual</a>
-      </div>
-      <div class="footer-col">
-        <h4>Sobre nosotras</h4>
-        <a href="#como-funciona">Cómo funciona</a>
-        <a href="#sobre-nosotras">Quiénes somos</a>
-        <a href="#comunidad">Comunidad Flora</a>
-        <a href="aprende/">Aprende</a>
-        <a href="#pedido">¿Dónde está mi pedido?</a>
-        <a href="#faq">Preguntas frecuentes</a>
-      </div>
-      <div class="footer-col">
-        <h4>Políticas</h4>
-        <a href="#" onclick="openModal('modal-garantia', event)">Garantía y devoluciones</a>
-        <a href="#" onclick="openModal('modal-privacidad', event)">Privacidad de datos</a>
-        <a href="#" onclick="openModal('modal-terminos', event)">Términos y condiciones</a>
-      </div>
+    <div class="foot-grid">
+      <div><div class="foot-logo"><img src="assets/wordmark-full.png" alt="FloraTens"></div><p style="margin:0 0 14px">Tu masajeador de bienestar, para esos días del mes en que tu cuerpo pide ir más despacio.</p><a href="https://www.instagram.com/flora_tens/" target="_blank" rel="noopener">Instagram @flora_tens</a></div>
+      <div><h4>Tienda</h4><a href="#comprar">Comprar Flora</a><a href="#incluye">Qué incluye</a><a href="#como-funciona">Cómo funciona</a></div>
+      <div><h4>Ayuda</h4><a href="#faq">Preguntas frecuentes</a><a href="aprende/">Aprende con Flora</a><a href="guia/">Mi guía personal</a><a target="_blank" rel="noopener" href="https://wa.me/573180556641?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20Flora">WhatsApp</a></div>
+      <div><h4>Políticas</h4><a onclick="openModal('modal-garantia', event)">Devoluciones y garantía</a><a onclick="openModal('modal-privacidad', event)">Privacidad de datos</a><a onclick="openModal('modal-terminos', event)">Términos y condiciones</a></div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 FloraTens. Todos los derechos reservados.</span>
-      <span>Hecho con 🌸 en Colombia</span>
-    </div>
+    <div class="foot-bot"><span>© 2026 FloraTens. Todos los derechos reservados.</span><span>Hecho con 🌸 en Colombia</span></div>
   </div>
 </footer>
+
+<!-- barra de compra móvil -->
+<div class="sticky-buy" id="stickyBuy">
+  <div class="pr"><b id="stkPrice">$250.000</b><s>$380.000</s></div>
+  <button class="btn btn-pink" onclick="buyNow()">Comprar ahora</button>
+</div>
 
 <a class="wa-float" href="https://wa.me/573180556641?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20Flora%20%F0%9F%8C%B8" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 6.3A8.9 8.9 0 0 0 3.2 16.8L2 22l5.3-1.4A8.9 8.9 0 0 0 12 21.9a8.9 8.9 0 0 0 5.6-15.6ZM12 20a7.1 7.1 0 0 1-3.6-1l-.3-.2-3.1.8.8-3-.2-.3A7.1 7.1 0 1 1 12 20Z"/></svg><span>¿Dudas? Escríbenos</span></a>
 
@@ -1250,6 +769,7 @@
     </div>
   </div>
 </div>
+
 
 <script>
   // ---------- CARRITO ----------
@@ -1514,68 +1034,7 @@
     if (el) el.addEventListener('input', () => el.classList.remove('invalid'));
   });
 
-  // logotipo completo real (nav)
-  const WORDMARK_FULL = "assets/wordmark-full.png";
-  document.querySelectorAll('.js-wordmark').forEach(img => img.src = WORDMARK_FULL);
 
-  // producto real (inyectado una sola vez, reutilizado en varias tarjetas)
-  const PRODUCT_PHOTO = "assets/device-photo.png";
-  document.querySelectorAll('.js-product-photo').forEach(img => img.src = PRODUCT_PHOTO);
-  const ELECTRODE_PHOTO = "assets/electrode-photo.png";
-  document.querySelectorAll('.js-electrode-photo').forEach(img => img.src = ELECTRODE_PHOTO);
-
-  // sticky header shadow
-  const header = document.getElementById('header');
-  window.addEventListener('scroll', () => {
-    header.classList.toggle('scrolled', window.scrollY > 10);
-  });
-
-  // scroll reveal
-  const revealEls = document.querySelectorAll('.reveal');
-  const io = new IntersectionObserver((entries) => {
-    entries.forEach(e => { if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
-  }, { threshold: 0.15 });
-  revealEls.forEach(el => io.observe(el));
-
-  // faq accordion
-  document.querySelectorAll('.faq-item').forEach(item => {
-    const q = item.querySelector('.faq-q');
-    const a = item.querySelector('.faq-a');
-    q.addEventListener('click', () => {
-      const isOpen = item.classList.contains('open');
-      document.querySelectorAll('.faq-item.open').forEach(o => { o.classList.remove('open'); o.querySelector('.faq-a').style.maxHeight = null; });
-      if(!isOpen){
-        item.classList.add('open');
-        a.style.maxHeight = a.scrollHeight + 'px';
-      }
-    });
-  });
-
-  // preventa -> WhatsApp
-  function goToPreventa(){
-    window.open('https://wa.me/573180556641?text=Hola%2C%20quiero%20comprar%20mi%20Flora%20%F0%9F%8C%B8', '_blank');
-  }
-
-  // mobile nav toggle style injection
-  const style = document.createElement('style');
-  style.textContent = `
-    @media (max-width:880px){
-      header{ position:sticky; }
-      #navlinks{
-        position:absolute; top:100%; left:0; right:0; background:#FFFDFB;
-        flex-direction:column; padding:20px 28px; gap:18px;
-        transform:translateY(-120%); transition:transform .3s ease; box-shadow:0 10px 30px rgba(59,53,116,0.1);
-        z-index:90;
-      }
-      #navlinks.mobile-open{transform:translateY(0); display:flex;}
-    }
-  `;
-  document.head.appendChild(style);
-
-  // cerrar el menú móvil al hacer clic en un enlace
-  document.querySelectorAll('#navlinks a').forEach(link => {
-    link.addEventListener('click', () => document.getElementById('navlinks').classList.remove('mobile-open'));
-  });
 </script>
 
 <!-- MODAL: Garantía y devoluciones -->
@@ -1585,7 +1044,7 @@
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
     </button>
     <span class="modal-icon" role="img" aria-label="Flora"></span><span class="eyebrow">Compra con confianza</span>
-    <h2 style="font-size:28px; margin-top:12px;">Garantía y devoluciones</h2>
+    <h2 style="font-size:28px; margin-top:12px;">Devoluciones y garantía</h2>
     <p style="color:var(--text-muted); font-size:14.5px; margin-top:10px; line-height:1.6;">Tres protecciones distintas, para que sepas exactamente qué cubre cada una.</p>
 
     <div style="overflow-x:auto; margin:28px 0;">
@@ -1609,7 +1068,7 @@
             <td style="padding:14px 18px; color:var(--indigo-dark);">1 año mínimo, para productos nuevos</td>
           </tr>
           <tr>
-            <td style="padding:14px 18px; font-weight:600; color:var(--indigo-dark);">Garantía de satisfacción FloraTens</td>
+            <td style="padding:14px 18px; font-weight:600; color:var(--indigo-dark);">Devolución FloraTens (60 días)</td>
             <td style="padding:14px 18px; color:var(--text-muted);">Compromiso voluntario de la marca, adicional a la ley</td>
             <td style="padding:14px 18px; color:var(--text-muted);">60 días</td>
           </tr>
@@ -1619,10 +1078,10 @@
 
     <div style="background:var(--blush); border-radius:18px; padding:26px 28px;">
       <p style="font-family:'Fraunces',serif; font-style:italic; font-size:16.5px; line-height:1.6; color:var(--indigo-dark); margin:0;">
-        "Garantía de satisfacción FloraTens: si dentro de los primeros 60 días no estás conforme con tu experiencia, puedes devolver el dispositivo (en buen estado, con electrodos originales) y te reembolsamos el valor pagado."
+        "Devolución FloraTens: si en 60 días no te funciona, puedes devolver el dispositivo (en buen estado, con electrodos originales) y te regresamos el valor del producto. El costo del envío lo paga la clienta y no se reembolsa."
       </p>
       <div style="margin-top:18px; padding-top:18px; border-top:1px solid var(--mauve-light); font-size:12.5px; color:var(--text-muted); line-height:1.65;">
-        El costo de envío de la devolución corre por cuenta de la clienta. El dispositivo debe llegar en buen estado, con sus electrodos originales incluidos. El reembolso se realiza al mismo medio de pago utilizado en la compra.
+        El costo del envío, tanto de la compra como de la devolución, lo paga la clienta y no se reembolsa. El dispositivo debe llegar en buen estado, con sus electrodos originales incluidos. El reembolso se realiza al mismo medio de pago utilizado en la compra.
       </div>
     </div>
   </div>
@@ -1701,6 +1160,7 @@
     </div>
   </div>
 </div>
+
 <script>
   function openModal(id, e){
     if(e) e.preventDefault();
@@ -1719,37 +1179,66 @@
   });
 </script>
 
-
 <script>
 (function(){
-  var q1=document.getElementById('q1');
-  if(q1){for(var n=1;n<=10;n++){q1.insertAdjacentHTML('beforeend','<input type="radio" name="q1" id="q1_'+n+'" value="'+n+'"><label for="q1_'+n+'">'+n+'</label>');}}
-  var go=document.getElementById('qgo'),res=document.getElementById('qres');
-  var WAB='https://wa.me/573180556641?text=';
-  if(go){go.addEventListener('click',function(){
-    var f=document.getElementById('quiz');
-    var p=f.querySelector('input[name=q1]:checked'),d=f.querySelector('input[name=q2]:checked'),i=f.querySelector('input[name=q3]:checked');
-    if(!p||!d||!i){res.className='qres show warn';res.innerHTML='<div class="soft"><p>Responde las preguntas 1, 2 y 3 para ver tu resultado 🌸</p></div>';return;}
-    var pain=+p.value,alarm=f.querySelectorAll('input[name=alarm]:checked').length>0,stop=f.querySelectorAll('input[name=stop]:checked').length>0;
-    var html,cls='qres show';
-    if(stop){cls+=' warn';html='<div class="soft"><h3>Mejor consúltalo antes</h3><p>Por lo que nos cuentas, <b>no deberías usar Flora</b> sin hablar antes con tu médica (embarazo, marcapasos o dispositivos implantados). Tu seguridad es lo primero. 💗</p></div>';}
-    else{
-      var lvl=pain>7?'intenso':(pain>5?'moderado':'más leve');
-      var mode=pain>7?3:(pain>5?2:1);
-      html='<div class="soft"><h3>Tu cólico se parece a uno '+lvl+' ('+pain+'/10)</h3>';
-      if(alarm){cls+=' warn';html+='<p>Marcaste señales que conviene revisar con tu ginecóloga: dolor fuera de la regla, que aumenta, sangrado muy abundante o fiebre. <b>Te recomendamos consultarla.</b> Flora es un apoyo de bienestar y no reemplaza la atención médica.</p>';}
-      else{html+='<p>Flora puede acompañarte con calor suave y masaje. En tu guía te sugeriríamos empezar por el <b>modo '+mode+'</b>, subiendo la intensidad poco a poco, hasta que se sienta firme pero cómodo. Cada cuerpo es distinto y los resultados pueden variar.</p>';}
-      html+='<div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:16px;"><a class="btn" href="#producto">Quiero mi Flora</a><a class="btn btn-outline" target="_blank" rel="noopener" href="'+WAB+encodeURIComponent('Hola, hice el test de Flora (dolor '+pain+'/10) y tengo una pregunta 🌸')+'">Preguntar por WhatsApp</a></div></div>';
-    }
-    res.className=cls;res.innerHTML=html;res.scrollIntoView({behavior:'smooth',block:'nearest'});
-  });}
-  window.trackOrder=function(e){
-    e.preventDefault();
-    var n=document.getElementById('trk-n').value.trim(),nm=document.getElementById('trk-name').value.trim();
-    if(!n||!nm)return false;
-    window.open('https://wa.me/573180556641?text='+encodeURIComponent('Hola, quiero saber el estado de mi pedido '+n+' a nombre de '+nm+' 🌸'),'_blank');
-    return false;
+  // galería
+  var slides=[].slice.call(document.querySelectorAll('.gal-main .slide')), thumbs=[].slice.call(document.querySelectorAll('.thumb')), cur=0;
+  window.galSet=function(i){
+    cur=(i+slides.length)%slides.length;
+    slides.forEach(function(s,k){s.classList.toggle('on',k===cur);});
+    thumbs.forEach(function(t,k){t.classList.toggle('on',k===cur);});
+    if(cur!==3){var v=document.getElementById('galVid'); if(v&&!v.paused) v.pause();}
   };
+  window.galGo=function(d){galSet(cur+d);};
+  var sx=null, gm=document.getElementById('galMain');
+  gm.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});
+  gm.addEventListener('touchend',function(e){ if(sx===null) return; var dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>45) galGo(dx<0?1:-1); sx=null;},{passive:true});
+
+  // ofertas
+  var WAC='https://wa.me/573180556641?text='+encodeURIComponent('Hola, quiero el combo amigas: 2 Flora por $460.000 🌸');
+  function sel(){ var r=document.querySelector('input[name=offer]:checked'); return r?r.value:'uno'; }
+  function upd(){
+    var c=sel()==='combo';
+    document.getElementById('priceNow').textContent=c?'$460.000':'$250.000';
+    document.getElementById('priceWas').textContent=c?'$500.000':'$380.000';
+    document.getElementById('priceOff').textContent=c?'Ahorran $40.000':'Ahorras $130.000';
+    document.getElementById('ctaTxt').textContent=c?'Pedir combo por WhatsApp':'Comprar ahora — $250.000';
+    document.getElementById('stkPrice').textContent=c?'$460.000':'$250.000';
+  }
+  [].forEach.call(document.querySelectorAll('input[name=offer]'),function(r){r.addEventListener('change',upd);});
+  window.goToPreventa=function(){window.open('https://wa.me/573180556641?text='+encodeURIComponent('Hola, quiero comprar mi Flora 🌸'),'_blank');};
+  window.buyNow=function(){
+    if(sel()==='combo'){ window.open(WAC,'_blank'); return; }
+    addToCart('kit-flora-anual');
+  };
+
+  // cuenta regresiva: promo hasta el 31 dic 2026, 11:59 pm hora Colombia
+  var END=new Date('2027-01-01T04:59:59Z').getTime();
+  function tick(){
+    var d=END-Date.now(), p=document.getElementById('promo');
+    if(d<=0){ if(p) p.style.display='none'; [].forEach.call(document.querySelectorAll('.gal-badge'),function(e){e.textContent='Precio especial';}); return; }
+    var D=Math.floor(d/864e5), H=Math.floor(d%864e5/36e5), M=Math.floor(d%36e5/6e4);
+    document.getElementById('cdD').textContent=D; document.getElementById('cdH').textContent=('0'+H).slice(-2); document.getElementById('cdM').textContent=('0'+M).slice(-2);
+  }
+  tick(); setInterval(tick,30000);
+
+  // barra móvil: aparece al pasar el botón principal
+  var sb=document.getElementById('stickyBuy'), cta=document.getElementById('add-btn-kit-flora-anual');
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){ sb.classList.toggle('show', !es[0].isIntersecting && es[0].boundingClientRect.top<0); },{threshold:0}).observe(cta);
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in'); io.unobserve(e.target);}});},{threshold:.12});
+    [].forEach.call(document.querySelectorAll('.reveal'),function(el){io.observe(el);});
+  } else { [].forEach.call(document.querySelectorAll('.reveal'),function(el){el.classList.add('in');}); }
+
+  // FAQ
+  [].forEach.call(document.querySelectorAll('.faq-item'),function(item){
+    var q=item.querySelector('.faq-q'), a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.contains('open');
+      [].forEach.call(document.querySelectorAll('.faq-item.open'),function(o){o.classList.remove('open'); o.querySelector('.faq-a').style.maxHeight=null;});
+      if(!open){item.classList.add('open'); a.style.maxHeight=a.scrollHeight+'px';}
+    });
+  });
 })();
 </script>
 </body>
